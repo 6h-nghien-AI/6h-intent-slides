@@ -1,0 +1,27 @@
+# Lộ trình
+
+## Tuần 0 — Chuẩn bị (đang ở đây)
+- [x] Khảo sát đối thủ, chốt hướng đi (0001)
+- [x] Chốt dùng một repo chung (0002)
+- [x] Danh mục ý định v0.1
+- [x] Phân vai A/B/C
+- [ ] Đặt tên dự án
+- [ ] Chọn license (MIT đề xuất) — cần tên chủ sở hữu bản quyền
+- [ ] Tạo GitHub Organization, mời bạn, đẩy repo lên, bật branch protection
+- [ ] Điền tên GitHub thật vào `.github/CODEOWNERS`
+
+## Tuần 1 — Hợp đồng chung
+- [ ] Cả nhóm chốt `schema/representation.schema.json` v1
+- [ ] A viết spec mẫu đầy đủ cho 1 ý định (`comparison`) theo `grammar/_template.md`
+- [ ] C gom ≥3 deck thật (khác template) vào `examples/`
+
+## MVP (v0.1)
+- 8 ý định [MVP] × 4 cách thể hiện mỗi ý định
+- Đọc .pptx, đề xuất 3 phương án/slide, người dùng duyệt, ghi lại vào file giữ master gốc
+- Kiểm tra nhịp deck cơ bản (cảnh báo slide liền nhau cùng khung)
+- Ảnh trước/sau trên 3 deck mẫu trong README
+
+## Sau MVP
+- Mở rộng ý định; chiều `delivery` (chiếu / đọc / in)
+- Hỗ trợ tiếng Việt (font lỗi dấu, xuống dòng)
+- Google Slides

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "representation.schema.json",
+  "title": "Representation (DRAFT v0 — chưa chốt)",
+  "description": "Mô tả một cách thể hiện cho một ý định. Tọa độ theo tỉ lệ 0–1 của vùng nội dung slide, để áp được lên mọi slide master.",
+  "type": "object",
+  "required": ["id", "intent", "name", "use_when", "slots", "regions"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "vd. comparison.before-after-split" },
+    "intent": { "type": "string", "description": "id ý định trong docs/design/intents.md" },
+    "name": { "type": "string" },
+    "use_when": { "type": "array", "items": { "type": "string" } },
+    "avoid_when": { "type": "array", "items": { "type": "string" } },
+    "delivery": {
+      "type": "array",
+      "items": { "enum": ["projected", "read", "print"] },
+      "description": "Bối cảnh phù hợp; bỏ trống = mọi bối cảnh"
+    },
+    "slots": {
+      "type": "array",
+      "description": "Các ô nội dung cần điền",
+      "items": {
+        "type": "object",
+        "required": ["name", "kind"],
+        "properties": {
+          "name": { "type": "string" },
+          "kind": { "enum": ["title", "text", "number", "image", "chart", "icon", "list", "quote"] },
+          "max_chars": { "type": "integer" },
+          "min_items": { "type": "integer" },
+          "max_items": { "type": "integer" },
+          "required": { "type": "boolean", "default": true }
+        }
+      }
+    },
+    "regions": {
+      "type": "array",
+      "description": "Vị trí mỗi slot",
+      "items": {
+        "type": "object",
+        "required": ["slot", "x", "y", "w", "h"],
+        "properties": {
+          "slot": { "type": "string" },
+          "x": { "type": "number", "minimum": 0, "maximum": 1 },
+          "y": { "type": "number", "minimum": 0, "maximum": 1 },
+          "w": { "type": "number", "minimum": 0, "maximum": 1 },
+          "h": { "type": "number", "minimum": 0, "maximum": 1 },
+          "emphasis": { "enum": ["focal", "primary", "secondary", "muted"] },
+          "bleed": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "fingerprint": {
+      "type": "object",
+      "description": "Đặc trưng dùng cho bộ lập nhịp deck",
+      "properties": {
+        "skeleton": { "type": "string", "description": "vd. split-2, grid-3, hero, full-bleed" },
+        "density": { "enum": ["sparse", "medium", "dense"] },
+        "reading_direction": { "enum": ["left-right", "top-down", "center-out", "z"] }
+      }
+    }
+  }
+}
