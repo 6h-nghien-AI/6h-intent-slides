@@ -12,6 +12,7 @@ Trạng thái: **đang thiết kế** — chưa dùng được. License: [MIT](L
 
 | Muốn biết | Đọc |
 |---|---|
+| **Spec tổng hợp (Word)** | [docs/spec/intent-slides-spec-v1.docx](docs/spec/intent-slides-spec-v1.docx) |
 | Vì sao làm hướng này | [docs/decisions/0001-huong-di-da-dang-cach-the-hien.md](docs/decisions/0001-huong-di-da-dang-cach-the-hien.md) |
 | Phạm vi v1 | [docs/decisions/0003-v1-report-academic-canva.md](docs/decisions/0003-v1-report-academic-canva.md) |
 | Quy trình 3 cổng duyệt | [docs/design/workflow.md](docs/design/workflow.md) |
