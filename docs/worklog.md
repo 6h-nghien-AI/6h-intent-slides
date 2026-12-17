@@ -12,7 +12,9 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 - Repo công khai, đặt trong một GitHub Organization chung
 - Giữ email Gmail hiện tại trong lịch sử commit (người dùng đã biết email sẽ hiện công khai)
 
-**Đang dở:** tạo Organization + repo trống trên GitHub, rồi đẩy lên.
+**Đã làm:** tạo org `6h-nghien-AI`, đẩy repo công khai lên https://github.com/6h-nghien-AI/6h-intent-slides (tên repo có tiền tố `6h-`, tên dự án vẫn là `intent-slides`).
+
+**Việc tiếp theo:** mời bạn vào org, bật branch protection cho `main`, điền tên GitHub thật vào `.github/CODEOWNERS`.
 
 ## 2026-12-14
 **Đã làm**

@@ -7,7 +7,7 @@
 - [x] Phân vai A/B/C
 - [x] Đặt tên dự án: `intent-slides`
 - [x] License MIT, chủ bản quyền "intent-slides contributors"
-- [ ] Tạo GitHub Organization, đẩy repo lên (công khai)
+- [x] Tạo GitHub Organization `6h-nghien-AI`, đẩy repo lên công khai: https://github.com/6h-nghien-AI/6h-intent-slides
 - [ ] Mời bạn vào Organization, bật branch protection cho `main`
 - [ ] Điền tên GitHub thật vào `.github/CODEOWNERS`
 
