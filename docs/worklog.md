@@ -5,6 +5,15 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-17
+**Quyết định**
+- Tên dự án: `intent-slides`
+- License MIT, chủ bản quyền "intent-slides contributors"
+- Repo công khai, đặt trong một GitHub Organization chung
+- Giữ email Gmail hiện tại trong lịch sử commit (người dùng đã biết email sẽ hiện công khai)
+
+**Đang dở:** tạo Organization + repo trống trên GitHub, rồi đẩy lên.
+
 ## 2026-12-14
 **Đã làm**
 - Khảo sát các repo AI làm slide → `docs/research/2026-12-landscape.md`

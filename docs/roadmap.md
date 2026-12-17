@@ -5,9 +5,10 @@
 - [x] Chốt dùng một repo chung (0002)
 - [x] Danh mục ý định v0.1
 - [x] Phân vai A/B/C
-- [ ] Đặt tên dự án
-- [ ] Chọn license (MIT đề xuất) — cần tên chủ sở hữu bản quyền
-- [ ] Tạo GitHub Organization, mời bạn, đẩy repo lên, bật branch protection
+- [x] Đặt tên dự án: `intent-slides`
+- [x] License MIT, chủ bản quyền "intent-slides contributors"
+- [ ] Tạo GitHub Organization, đẩy repo lên (công khai)
+- [ ] Mời bạn vào Organization, bật branch protection cho `main`
 - [ ] Điền tên GitHub thật vào `.github/CODEOWNERS`
 
 ## Tuần 1 — Hợp đồng chung

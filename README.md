@@ -1,11 +1,11 @@
-# (Tên dự án — chưa đặt)
+# intent-slides
 
 Skill cài vào AI (Claude, Codex, Cursor…) giúp **hoàn thiện slide thuyết trình có sẵn** bằng cách
 chọn **cách thể hiện theo ý nghĩa nội dung** — không bốc bố cục từ catalog — và giữ nguyên bộ nhận diện của người dùng.
 
 > *Đổi cách thể hiện, không đổi bộ nhận diện.*
 
-Trạng thái: **đang thiết kế** — chưa dùng được.
+Trạng thái: **đang thiết kế** — chưa dùng được. License: [MIT](LICENSE).
 
 ## Bắt đầu đọc từ đâu
 
