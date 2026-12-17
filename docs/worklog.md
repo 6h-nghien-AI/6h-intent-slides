@@ -19,7 +19,11 @@ Ruleset "protect main" đã tạo nhưng **chưa có hiệu lực** (đang Disab
 
 **Phân vai:** chưa chia A/B/C — `@daohuuloc1405-sudo` và `@nhthinh1110` cùng phụ trách mọi thư mục, PR cần người kia duyệt.
 
-**Việc tiếp theo:** mời `@nhthinh1110` vào org, bật ruleset cho `main`, thêm mô tả + topics (hộp thoại web báo lỗi khi lưu — tạm bỏ qua).
+**Hoàn tất Tuần 0:** `@nhthinh1110` đã vào org (Owner); ruleset "protect main" có hiệu lực trên `main`
+(cấm xoá, cấm force push, bắt PR + 1 người duyệt); CODEOWNERS hết lỗi. Từ đây mọi thay đổi đi qua nhánh → PR.
+Còn treo: mô tả + topics cho repo (hộp thoại web báo lỗi khi lưu).
+
+**Việc tiếp theo:** Tuần 1 — cả nhóm chốt `schema/representation.schema.json` v1 (xem `docs/roadmap.md`).
 
 ## 2026-12-14
 **Đã làm**
