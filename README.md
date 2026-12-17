@@ -29,10 +29,11 @@ docs/          Tài liệu nội bộ: nghiên cứu, quyết định, thiết k
 schema/        Hợp đồng chung A↔B: định dạng mô tả một cách thể hiện       (A + B)
 grammar/       Ngữ pháp: mỗi ý định → các cách thể hiện                     (A)
 skills/        Thư mục skill cài vào AI (SKILL.md + tài nguyên)            (A)
-engine/        Code Python đọc/sửa .pptx, render xem trước                 (B)
-examples/      Deck mẫu thật dùng để test & demo                           (C)
+engine/        Code dựng PPTX theo template, đưa lên Canva, render, soát lỗi (B)
+examples/      Ví dụ công khai: report tự viết, ca kiểm thử                (C)
 evals/         Tiêu chí và kết quả đánh giá                                (C)
 .github/       CODEOWNERS, mẫu Issue (ý định mới, lỗi, đề xuất) và mẫu PR
+private/       Slide mẫu, report, deck của nhóm — chỉ trên máy, KHÔNG commit
 ```
 
 Tài liệu nội bộ viết tiếng Việt; tên file code, `id` trong schema và README công khai (sau này) viết tiếng Anh.
