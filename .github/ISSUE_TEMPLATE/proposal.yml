@@ -1,0 +1,25 @@
+name: Đề xuất
+description: Ý tưởng tính năng, thay đổi schema, hoặc thay đổi cách làm việc
+title: "[đề xuất] "
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vấn đề
+      description: Điều gì đang thiếu hoặc chưa ổn?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Đề xuất
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Ảnh hưởng tới
+      options:
+        - label: schema/ (cần cả A và B duyệt)
+        - label: Hướng đi sản phẩm (cần ghi quyết định mới trong docs/decisions/)

@@ -1,0 +1,27 @@
+name: Báo lỗi
+description: Skill hoặc engine chạy sai
+title: "[lỗi] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Chuyện gì đã xảy ra?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi điều gì?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+      description: Lệnh đã chạy, deck đã dùng (chỉ đính kèm deck được phép chia sẻ công khai)
+  - type: input
+    id: env
+    attributes:
+      label: Môi trường
+      description: AI đang dùng (Claude Code, Codex, Cursor…), hệ điều hành, phiên bản

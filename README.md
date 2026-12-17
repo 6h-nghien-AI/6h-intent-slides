@@ -28,7 +28,12 @@ skills/        Thư mục skill cài vào AI (SKILL.md + tài nguyên)          
 engine/        Code Python đọc/sửa .pptx, render xem trước                 (B)
 examples/      Deck mẫu thật dùng để test & demo                           (C)
 evals/         Tiêu chí và kết quả đánh giá                                (C)
-.github/       CODEOWNERS, mẫu Issue/PR
+.github/       CODEOWNERS, mẫu Issue (ý định mới, lỗi, đề xuất) và mẫu PR
 ```
 
 Tài liệu nội bộ viết tiếng Việt; tên file code, `id` trong schema và README công khai (sau này) viết tiếng Anh.
+
+## Đóng góp
+
+Đọc [CONTRIBUTING.md](CONTRIBUTING.md) và [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Mở Issue bằng một trong các mẫu có sẵn; mỗi PR điền theo mẫu PR.

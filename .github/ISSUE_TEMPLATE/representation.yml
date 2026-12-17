@@ -1,0 +1,34 @@
+name: Cách thể hiện mới
+description: Đề xuất một ý định mới, hoặc một cách thể hiện mới cho ý định đã có
+title: "[cách thể hiện] <intent-id>.<tên>"
+labels: ["grammar"]
+body:
+  - type: input
+    id: intent
+    attributes:
+      label: Ý định
+      description: id trong docs/design/intents.md (vd. comparison). Nếu là ý định mới, ghi "mới:" + tên.
+    validations:
+      required: true
+  - type: textarea
+    id: use_when
+    attributes:
+      label: Dùng khi
+      description: Nội dung như thế nào thì cách thể hiện này hợp?
+    validations:
+      required: true
+  - type: textarea
+    id: avoid_when
+    attributes:
+      label: Không dùng khi
+  - type: textarea
+    id: sketch
+    attributes:
+      label: Phác thảo bố cục
+      description: ASCII, ảnh chụp, hoặc link tới ví dụ thật
+    validations:
+      required: true
+  - type: textarea
+    id: why_different
+    attributes:
+      label: Khác gì các cách thể hiện đã có?

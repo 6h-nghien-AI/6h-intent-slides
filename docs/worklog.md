@@ -14,7 +14,10 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 **Đã làm:** tạo org `6h-nghien-AI`, đẩy repo công khai lên https://github.com/6h-nghien-AI/6h-intent-slides (tên repo có tiền tố `6h-`, tên dự án vẫn là `intent-slides`).
 
-**Việc tiếp theo:** mời bạn vào org, bật branch protection cho `main`, điền tên GitHub thật vào `.github/CODEOWNERS`.
+**Rà repo trên GitHub:** thêm mẫu Issue (cách thể hiện mới, lỗi, đề xuất), mẫu PR, `CODE_OF_CONDUCT.md`; sửa README.
+Ruleset "protect main" đã tạo nhưng **chưa có hiệu lực** (đang Disabled, chưa chọn nhánh áp dụng).
+
+**Việc tiếp theo:** bật ruleset cho `main`, mời bạn vào org, điền tên GitHub thật vào `.github/CODEOWNERS`, thêm mô tả + topics cho repo.
 
 ## 2026-12-14
 **Đã làm**
