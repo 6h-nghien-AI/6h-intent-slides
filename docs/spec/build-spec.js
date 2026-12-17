@@ -86,7 +86,7 @@ const c = [];
 c.push(new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun("Spec v1 — intent-slides")] }));
 c.push(p("Skill AI biến full report thành deck trên Canva cho thuyết trình học thuật", { run: { size: 26, color: "555555" } }));
 c.push(table(["Mục", "Nội dung"], [
-  ["Phiên bản", "1.0 — 2026-12-18"],
+  ["Phiên bản", "1.1 — 2026-12-18"],
   ["Trạng thái", "Bản nháp, chờ cả nhóm duyệt"],
   ["Nhóm", "@daohuuloc1405-sudo · @nhthinh1110 · @itskoi-thefish"],
   ["Nguồn", "Quyết định 0001, 0003 trong repo; spec gốc \"Skill làm slide New Gen Academic\" (@nhthinh1110, 2026-12-14)"],
@@ -113,6 +113,7 @@ c.push(note("**Nguyên tắc ưu tiên:** làm đúng trước khi làm đủ. C
 c.push(h1("2. Người dùng và vấn đề"));
 c.push(p("**Người dùng v1:** sinh viên làm thuyết trình môn học và case competition / pitch (hai loại dùng chung một logic), bắt đầu từ chính nhóm."));
 c.push(p("**Đầu vào:** full report hoặc full content đã chốt, kèm reference, flow, framework nếu có, và template của người dùng."));
+c.push(p("**Template nhận ở 3 dạng: file .pptx, PDF hoặc ảnh chụp.** Với .pptx, skill đọc trực tiếp màu, font, lưới, layout. Với PDF và ảnh, skill rút ra màu, font gần nhất và lưới, rồi đưa cho người dùng xác nhận ở bước brief trước khi dùng. Template chỉ dùng để lấy bộ nhận diện; việc hoàn thiện một deck .pptx có sẵn vẫn để sau v1 (mục 3)."));
 c.push(table(["Vấn đề hiện tại", "Yêu cầu cho skill", "Cách kiểm tra"], [
   ["Content bị cắt mất ý quan trọng", "Liệt kê mọi ý của report trước khi rút gọn; ý nào cũng có chỗ đến", "Bảng đối chiếu ý → slide, không ý A nào bỏ trống"],
   ["Format chỉ có bảng, bullet, flow đơn giản", "Chọn cách thể hiện theo quan hệ giữa các ý", "Storyboard ghi rõ cách thể hiện cho từng slide"],
@@ -169,21 +170,24 @@ c.push(h2("5.1 Quy tắc"));
   "Cuối cùng đối chiếu ngược: mọi ý A có mặt trên deck, đúng nghĩa.",
 ].forEach((t) => c.push(num(t, "rules")));
 c.push(h2("5.2 Bảng ý có định danh"));
+c.push(p("**Một ý** là một luận điểm có thể đúng hoặc sai một cách độc lập. Mỗi số liệu (số + đơn vị) là **một dữ kiện riêng**, gắn vào ý chứa nó. Câu chứa hai luận điểm thì tách thành hai ý. Định nghĩa này là **tạm thời**, xem lại sau M2."));
 c.push(p("Mỗi ý có mã riêng không đổi suốt quy trình (vd. `I-012`), loại ý, mức A/B/C, vị trí trong report, câu gốc, và các dữ kiện rút ra (số + đơn vị, tên riêng, thuật ngữ, citation). Mọi phần tử chữ trên slide mang danh sách mã ý nó lấy từ đâu. Phần tử nội dung không có nguồn bị coi là ý tự thêm."));
 c.push(h2("5.3 Đối chiếu ngược: 5 lớp (bản nháp, cần phát triển)"));
 c.push(p("Chạy hai lần: sau storyboard (cổng 2) và sau khi dựng xong deck (bước 7)."));
 c.push(table(["Lớp", "Kiểm tra gì", "Bắt được lỗi kiểu", "Cách làm"], [
   ["1. Phủ", "Mỗi ý A gắn với ít nhất 1 phần tử trên slide; ý B có trong notes", "Ý A bị rơi mất", "Đếm từ danh sách mã ý"],
   ["2. Dữ kiện", "Số, đơn vị, tên riêng, citation khớp đúng ý được gắn", "Sai số, đổi đơn vị, số lạ không có nguồn", "So khớp sau chuẩn hoá"],
-  ["3. Nghĩa", "Chữ trên slide giữ đủ nghĩa của ý A", "Thiếu một vế, đổi nghĩa, phóng đại, nói nhẹ đi", "Một lượt AI độc lập: chỉ thấy câu gốc + chữ trên slide"],
+  ["3. Nghĩa", "Chữ trên slide giữ đủ nghĩa của ý A", "Thiếu một vế, đổi nghĩa, phóng đại, nói nhẹ đi", "Subagent riêng: chỉ thấy câu gốc + chữ trên slide"],
   ["4. Chéo slide", "Hai ô gần như trùng chữ; cùng một số liệu mang hai tên", "Ô sau chép ô trước làm rơi ý thật; thuật ngữ lệch", "So độ giống; gom dữ kiện theo giá trị"],
-  ["5. Đọc ngược", "Chỉ đọc deck, tóm tắt lại, so với danh sách ý A", "Ý có mặt nhưng không còn nhận ra", "Một lượt AI không được xem report"],
+  ["5. Đọc ngược", "Chỉ đọc deck, tóm tắt lại, so với danh sách ý A", "Ý có mặt nhưng không còn nhận ra", "Subagent riêng: không được xem report"],
 ], [1.2, 3, 3, 3]));
 c.push(gap());
+c.push(p("**Lớp 3 và lớp 5 chạy bằng subagent**, tách khỏi phiên đang dựng deck: subagent mới không mang ngữ cảnh của phiên chính và chỉ nhận đúng đầu vào ghi ở cột \"Cách làm\". Như vậy AI không tự chấm bài của chính mình."));
 c.push(p("Lỗi lớp 1–2 và \"đổi nghĩa\" ở lớp 3 **chặn** việc giao deck; còn lại là cảnh báo. Mâu thuẫn trong chính report chỉ báo, không tự sửa."));
 c.push(p("**Hai mẫu lỗi dùng làm ca kiểm thử** (viết lại thành report tự tạo, không dùng dữ liệu gốc):"));
 c.push(bullet("**Ô trùng làm rơi ý:** hai ô trung hạn và dài hạn trùng nguyên văn; ý dài hạn thật không xuất hiện ở đâu."));
 c.push(bullet("**Một số liệu, hai tên gọi:** report gọi cùng một con số bằng hai chỉ số khác nhau ở hai phần."));
+c.push(note("**Gắn cờ (v1.1):** hiện mới có 2 ca kiểm thử, chưa đủ để chứng minh \"bắt được mọi lỗi\" ở M2. Đề xuất tăng lên khoảng 8–10 ca, mỗi lớp ít nhất 1 ca. Chưa phải yêu cầu, cần nhóm xem lại."));
 
 // 6
 c.push(h1("6. Chọn cách thể hiện"));
@@ -205,6 +209,12 @@ c.push(table(["Chế độ", "Dùng khi"], [
 ], [1, 4]));
 c.push(gap());
 c.push(p("Skill luôn hỏi chế độ ở bước brief. **Không đặt ngưỡng cứng** về số từ hay cỡ chữ (quyết định 0003)."));
+c.push(p("Để script ở bước 7 có cái để đo, v1.1 thêm **ngưỡng mềm**: vượt ngưỡng thì **chỉ cảnh báo, không chặn**. Con số dưới đây là giá trị khởi điểm, chỉnh lại sau M3."));
+c.push(table(["Ngưỡng mềm", "Present", "Read"], [
+  ["Cỡ chữ thân tối thiểu", "14 pt", "10 pt"],
+  ["Mức lấp vùng chữ (diện tích chữ / diện tích ô)", "40–85%", "50–95%"],
+], [3, 1, 1]));
+c.push(gap());
 c.push(h2("6.3 Ngữ pháp ghép từ thành phần"));
 c.push(p("Cách thể hiện không bốc từ một catalog cố định mà **ghép từ các thành phần bố cục**: chia lưới, điểm nhấn, tương phản kích thước, khoảng trắng, tràn viền, hướng đọc, cách mã hoá (chữ, số, sơ đồ, hình). Các thành phần được **rút phần lớn từ slide mẫu** của nhóm (mốc M1)."));
 c.push(p("Mỗi cách thể hiện được mô tả thành một thẻ: dùng khi nào, không dùng khi nào, các ô nội dung và sức chứa chữ, vùng bố cục theo tỉ lệ, đặc trưng cho bộ lập nhịp. Định dạng thẻ theo schema/representation.schema.json."));
@@ -233,7 +243,7 @@ c.push(p("**Không học theo:** nhồi nguyên đoạn report vào ô; canh đ�
 c.push(h1("8. Nền tảng và đầu ra"));
 c.push(bullet("**Chạy trên Claude trước.** Nén thư mục skill thành ZIP, tải lên ở Customize → Skills, bật code execution."));
 c.push(bullet("**Đầu ra trên Canva.** Dựng PPTX (chữ, bảng là object sửa được) rồi import vào Canva."));
-c.push(bullet("**Chart:** khi chạy bằng Claude, dùng **Claude in Chrome** để tạo chart trực tiếp trên Canva. Vẽ chart bằng shape vẫn được phép."));
+c.push(bullet("**Chart:** **mặc định vẽ bằng shape** (object sửa được trong PPTX). **Claude in Chrome** tạo chart trực tiếp trên Canva chỉ để thử nghiệm ở M0, chưa dùng trong quy trình chính, vì thao tác qua giao diện Canva dễ hỏng và khó tái lập."));
 c.push(bullet("**Không tạo slide dạng ảnh:** chữ trong ảnh AI sinh ra dễ nhoè, sai và không sửa được. Ảnh chỉ dùng để minh hoạ."));
 c.push(note("**Cần kiểm chứng ở M0:** giới hạn khi import PPTX vào Canva (số element mỗi file, bảng, font). Nhóm chưa nắm rõ — không thiết kế dựa trên con số nào cho tới khi test."));
 c.push(gap());
@@ -260,10 +270,10 @@ c.push(table(["Hạng mục", "Đạt khi", "Mức"], [
   ["Đúng nguồn", "Không sai số liệu, không ý tự thêm, không đổi nghĩa", "Bắt buộc"],
   ["Đúng template", "Màu, font, lưới theo template người dùng", "Bắt buộc"],
   ["Sửa được", "Chữ, bảng, chart chỉnh được trên Canva", "Bắt buộc"],
-  ["Hiển thị", "Không tràn, đè, cắt chữ sau khi lên Canva", "Bắt buộc"],
+  ["Hiển thị", "Không tràn, đè, cắt chữ sau khi lên Canva. Cỡ chữ dưới ngưỡng mềm (mục 6.2) thì cảnh báo", "Bắt buộc"],
   ["Đúng cách thể hiện", "Cách thể hiện hợp với ý định của slide", "Nên đạt"],
   ["Đa dạng", "Tối đa 2 slide liền nhau cùng một khung", "Nên đạt"],
-  ["Khoảng trống", "Không có mảng trống lớn vô chủ đích", "Nên đạt"],
+  ["Khoảng trống", "Không có mảng trống lớn vô chủ đích. Mức lấp vùng chữ ngoài ngưỡng mềm (mục 6.2) thì cảnh báo", "Nên đạt"],
   ["Công sửa tay", "Không quá 2 vòng sửa sau bản đầu", "Nên đạt"],
 ], [2, 5, 1.5]));
 c.push(gap());
@@ -272,14 +282,17 @@ c.push(p("Mỗi lỗi lặp lại được ghi vào qa-checklist — đó là c�
 // 11
 c.push(h1("11. Lộ trình"));
 c.push(p("Bước đầu tiên là thử đường ra Canva, vì nếu nó hỏng thì mọi thứ phía sau phải đổi."));
-c.push(table(["Mốc", "Việc", "Xong khi"], [
-  ["M0", "PPTX 3 slide (chữ dày, bảng, chart bằng shape) import vào Canva; thử chart bằng Claude in Chrome; đo giới hạn element", "Biết cái gì giữ được, giới hạn thật là bao nhiêu"],
-  ["M1", "Chọn 30–40 slide mẫu tiêu biểu, rút thành phần bố cục → ngữ pháp v1", "Có ngữ pháp cho các ý định academic hay gặp"],
-  ["M2", "Pipeline content: bảng ý, gắn mức, storyboard, đối chiếu ngược", "Bắt được mọi lỗi cài sẵn trong ca kiểm thử"],
-  ["M3", "Dựng 8–10 cách thể hiện hay dùng nhất trên template người dùng", "Mỗi cách thể hiện qua checklist"],
-  ["M4", "Ráp skill, chạy cả deck từ một report thật (không công khai)", "Qua hết mục bắt buộc"],
-  ["M5", "Chạy report môn khác, sửa skill", "Không quá 2 vòng sửa"],
-], [0.8, 5, 3.5]));
+c.push(table(["Mốc", "Việc", "Xong khi", "Người kiểm tra"], [
+  ["M0", "PPTX 3 slide (chữ dày, bảng, chart bằng shape) import vào Canva; thử chart bằng Claude in Chrome; đo giới hạn element", "Biết cái gì giữ được, giới hạn thật là bao nhiêu", "@nhthinh1110"],
+  ["M1", "Chọn 30–40 slide mẫu tiêu biểu, rút thành phần bố cục → ngữ pháp v1", "Có ngữ pháp cho các ý định academic hay gặp", "@itskoi-thefish"],
+  ["M2", "Pipeline content: bảng ý, gắn mức, storyboard, đối chiếu ngược", "Bắt được mọi lỗi cài sẵn trong ca kiểm thử", "@daohuuloc1405-sudo"],
+  ["M3", "Dựng 8–10 cách thể hiện hay dùng nhất trên template người dùng", "Mỗi cách thể hiện qua checklist", "@nhthinh1110"],
+  ["M4", "Ráp skill, chạy cả deck từ một report thật (không công khai)", "Qua hết mục bắt buộc", "@itskoi-thefish"],
+  ["M5", "Chạy report môn khác, sửa skill", "Không quá 2 vòng sửa", "@daohuuloc1405-sudo"],
+], [0.8, 5, 3.5, 2]));
+c.push(gap());
+c.push(p("**Người kiểm tra** (thêm ở v1.1) soát từng bước của mốc và xác nhận cột \"Xong khi\" trước khi mốc được đóng. Người kiểm tra không phải người làm chính của mốc đó. Bảng trên là đề xuất, nhóm chốt khi duyệt PR."));
+c.push(note("**Gắn cờ (v1.1):** rủi ro \"tốn lượt dùng\" (mục 13) chưa có cách đo. Đề xuất thêm chỉ số chi phí, ví dụ số lượt dùng cho mỗi 10 slide, vào tiêu chí của M4. Chưa phải yêu cầu, cần nhóm xem lại."));
 c.push(gap());
 c.push(p("Cách thể hiện nào chưa đạt thì để ngoài v1 — làm đúng trước khi làm đủ."));
 
@@ -314,9 +327,9 @@ c.push(p("**Câu hỏi mở:**"));
 [
   "Slide tiếng Anh, tiếng Việt hay cả hai? Quyết định bộ font.",
   "Canva Free hay Pro? Ảnh hưởng font và ảnh dùng được.",
-  "Một \"ý\" nhỏ tới mức nào: một câu, một luận điểm hay một đoạn?",
+  "Một \"ý\" nhỏ tới mức nào? **Tạm chốt ở v1.1:** một luận điểm đúng/sai được độc lập (mục 5.2).",
   "Mang mã ý theo deck sang Canva bằng cách nào: speaker notes hay file đi kèm?",
-  "Template người dùng đưa vào ở dạng nào: file .pptx, link Canva, hay ảnh chụp?",
+  "Template người dùng đưa vào ở dạng nào? **Đã chốt ở v1.1:** .pptx, PDF hoặc ảnh chụp (mục 2).",
   "Chia vai A/B/C cho 3 người thế nào?",
 ].forEach((t) => c.push(bullet(t)));
 
@@ -324,6 +337,7 @@ c.push(p("**Câu hỏi mở:**"));
 c.push(h1("14. Lịch sử thay đổi"));
 c.push(table(["Phiên bản", "Ngày", "Thay đổi"], [
   ["1.0", "2026-12-18", "Bản đầu: gộp spec New Gen Academic với quyết định 0001, 0003"],
+  ["1.1", "2026-12-18", "Template nhận .pptx, PDF, ảnh (mục 2) · định nghĩa tạm \"một ý\" (5.2) · lớp 3 và 5 chạy bằng subagent (5.3) · ngưỡng mềm cảnh báo cho Hiển thị và Khoảng trống (6.2, 10) · chart mặc định vẽ bằng shape (8) · thêm người kiểm tra cho từng mốc (11) · gắn cờ: tăng ca kiểm thử M2, chỉ số chi phí M4"],
 ], [1, 1.3, 5]));
 
 // ---------- document ----------

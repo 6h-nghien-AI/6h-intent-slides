@@ -5,6 +5,14 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-18 (khuya)
+- Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0
+- Template nhận .pptx, PDF, ảnh · định nghĩa tạm "một ý" · lớp 3 và 5 của đối chiếu ngược chạy bằng subagent
+- Ngưỡng mềm (chỉ cảnh báo) cho Hiển thị và Khoảng trống · chart mặc định vẽ bằng shape · người kiểm tra cho từng mốc
+- Gắn cờ, chưa thành yêu cầu: tăng ca kiểm thử M2 lên 8–10, chỉ số chi phí cho M4
+
+**Việc tiếp theo:** nhóm duyệt PR, chốt người kiểm tra từng mốc.
+
 ## 2026-12-18 (tối)
 - Thêm spec tổng hợp cho cả nhóm: `docs/spec/intent-slides-spec-v1.docx` (+ script tạo lại `build-spec.js`)
 - Đổi tên thật thành tên GitHub trong các file công khai; xoá tên thật khỏi metadata của file Word
