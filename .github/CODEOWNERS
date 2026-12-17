@@ -1,8 +1,7 @@
-# Thay @nguoi-A / @nguoi-B / @nguoi-C bằng tên GitHub thật trước khi đẩy lên.
-/docs/design/   @nguoi-A
-/grammar/       @nguoi-A
-/skills/        @nguoi-A
-/engine/        @nguoi-B
-/examples/      @nguoi-C
-/evals/         @nguoi-C
-/schema/        @nguoi-A @nguoi-B
+# Hiện tại cả hai thành viên cùng phụ trách mọi thư mục (xem docs/team/roles.md).
+# Mỗi PR tự động yêu cầu người còn lại duyệt.
+# Khi chia vai A/B/C rõ ràng, tách theo thư mục, ví dụ:
+#   /grammar/  @<người-A>
+#   /engine/   @<người-B>
+#   /schema/   @<người-A> @<người-B>
+*   @daohuuloc1405-sudo @nhthinh1110

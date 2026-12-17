@@ -1,5 +1,16 @@
 # Vai trò và cách làm việc
 
+## Phân công hiện tại (2026-12-17)
+
+| GitHub | Vai |
+|---|---|
+| `@daohuuloc1405-sudo` | A + B + C (chung) |
+| `@nhthinh1110` | A + B + C (chung) |
+
+Chưa chia vai: cả hai cùng phụ trách mọi thư mục, mọi PR cần người còn lại duyệt
+(`.github/CODEOWNERS`). Ba vai bên dưới vẫn dùng để **phân loại việc** (nhãn Issue, mẫu PR).
+Khi muốn chia rõ, cập nhật bảng này và tách CODEOWNERS theo thư mục.
+
 ## Hợp đồng chung giữa A và B
 
 File `schema/representation.schema.json` mô tả mỗi cách thể hiện: `intent`, `representation_id`,

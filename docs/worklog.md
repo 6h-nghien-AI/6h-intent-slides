@@ -17,7 +17,9 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 **Rà repo trên GitHub:** thêm mẫu Issue (cách thể hiện mới, lỗi, đề xuất), mẫu PR, `CODE_OF_CONDUCT.md`; sửa README.
 Ruleset "protect main" đã tạo nhưng **chưa có hiệu lực** (đang Disabled, chưa chọn nhánh áp dụng).
 
-**Việc tiếp theo:** bật ruleset cho `main`, mời bạn vào org, điền tên GitHub thật vào `.github/CODEOWNERS`, thêm mô tả + topics cho repo.
+**Phân vai:** chưa chia A/B/C — `@daohuuloc1405-sudo` và `@nhthinh1110` cùng phụ trách mọi thư mục, PR cần người kia duyệt.
+
+**Việc tiếp theo:** mời `@nhthinh1110` vào org, bật ruleset cho `main`, thêm mô tả + topics (hộp thoại web báo lỗi khi lưu — tạm bỏ qua).
 
 ## 2026-12-14
 **Đã làm**

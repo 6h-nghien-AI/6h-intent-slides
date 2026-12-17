@@ -9,7 +9,7 @@
 - [x] License MIT, chủ bản quyền "intent-slides contributors"
 - [x] Tạo GitHub Organization `6h-nghien-AI`, đẩy repo lên công khai: https://github.com/6h-nghien-AI/6h-intent-slides
 - [ ] Mời bạn vào Organization, bật branch protection cho `main`
-- [ ] Điền tên GitHub thật vào `.github/CODEOWNERS`
+- [x] Điền tên GitHub thật vào `.github/CODEOWNERS` (cả hai cùng mọi thư mục)
 
 ## Tuần 1 — Hợp đồng chung
 - [ ] Cả nhóm chốt `schema/representation.schema.json` v1
