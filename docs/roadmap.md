@@ -12,18 +12,27 @@
 - [x] Điền tên GitHub thật vào `.github/CODEOWNERS` (cả hai cùng mọi thư mục)
 - [ ] Thêm mô tả + topics cho repo (hộp thoại web báo lỗi khi lưu — tạm bỏ qua)
 
-## Tuần 1 — Hợp đồng chung (đang ở đây)
+## Tuần 1 — Chốt phạm vi v1 (đang ở đây)
+- [x] Gộp spec New Gen Academic của Thịnh → quyết định 0003
+- [ ] Mời Khôi vào org, chốt vai cho 3 người (`docs/team/roles.md`)
 - [ ] Cả nhóm chốt `schema/representation.schema.json` v1
-- [ ] A viết spec mẫu đầy đủ cho 1 ý định (`comparison`) theo `grammar/_template.md`
-- [ ] C gom ≥3 deck thật (khác template) vào `examples/`
+- [ ] Gom slide mẫu vào `private/` (không commit), chọn 30–40 slide tiêu biểu
 
-## MVP (v0.1)
-- 8 ý định [MVP] × 4 cách thể hiện mỗi ý định
-- Đọc .pptx, đề xuất 3 phương án/slide, người dùng duyệt, ghi lại vào file giữ master gốc
-- Kiểm tra nhịp deck cơ bản (cảnh báo slide liền nhau cùng khung)
-- Ảnh trước/sau trên 3 deck mẫu trong README
+## v1 — theo mốc của spec (đã bỏ bộ test Decathlon)
 
-## Sau MVP
-- Mở rộng ý định; chiều `delivery` (chiếu / đọc / in)
+| Mốc | Việc | Xong khi |
+|---|---|---|
+| **M0** | Thử đường ra Canva: PPTX 3 slide (chữ dày, bảng, chart bằng shape) import vào Canva; thử tạo chart bằng Claude in Chrome; đo giới hạn element | Biết cái gì giữ được, giới hạn thật là bao nhiêu |
+| **M1** | Rút **thành phần bố cục** từ slide mẫu → ngữ pháp v1 (`grammar/`) | Có ngữ pháp cho các ý định academic hay gặp |
+| **M2** | Pipeline content: bảng ý, gắn mức, storyboard, **đối chiếu ngược** (`content-fidelity.md`) | Bộ ca kiểm thử tổng hợp: không sót ý A, bắt được 2 mẫu lỗi |
+| **M3** | Dựng 8–10 cách thể hiện hay dùng nhất trên template người dùng | Mỗi cách thể hiện qua checklist |
+| **M4** | Ráp skill, chạy cả deck từ một report thật (không công khai) | Đủ ý, đúng nguồn, sửa được trên Canva |
+| **M5** | Chạy report môn khác, sửa skill | Không quá 2 vòng sửa |
+
+Cách thể hiện nào chưa đạt thì để ngoài v1 — làm đúng trước khi làm đủ.
+
+## Sau v1
+- Đầu vào là deck .pptx có sẵn (hoàn thiện deck)
+- Ngoài academic: báo cáo công việc, sales, pitch gọi vốn
+- ChatGPT và các AI khác (cùng chuẩn Agent Skills)
 - Hỗ trợ tiếng Việt (font lỗi dấu, xuống dòng)
-- Google Slides

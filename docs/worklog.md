@@ -5,6 +5,23 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-18
+**Quyết định** (gộp spec New Gen Academic của Thịnh → `docs/decisions/0003`)
+- Đầu vào: full report / full content · màu theo template người dùng · đầu ra trên Canva · bắt đầu với academic
+- Ngữ pháp ghép từ thành phần, rút phần lớn từ slide mẫu
+- Giữ quy tắc A/B/C, phát triển cơ chế đối chiếu ngược · giữ 3 cổng duyệt
+- Không đặt ngưỡng cứng số từ / cỡ chữ · bỏ bộ test Decathlon
+- Chart: Claude in Chrome trên Canva, hoặc shape; giới hạn element khi import cần đo ở M0
+- Nhóm thành 3 người; vai chưa chốt
+
+**Đã làm**
+- `docs/design/content-fidelity.md`: quy tắc + nháp cơ chế đối chiếu ngược 5 lớp
+- `docs/design/workflow.md`: 8 bước, 3 cổng
+- `intents.md` v0.2: thêm `named-framework`, `customer-journey`, `campaign-phases`; chế độ `present` / `read`
+- Roadmap theo mốc M0–M5; `private/` vào `.gitignore` cho dữ liệu mẫu
+
+**Việc tiếp theo:** mời thành viên thứ ba vào org, chốt vai, bắt đầu M0 (thử đường ra Canva).
+
 ## 2026-12-17
 **Quyết định**
 - Tên dự án: `intent-slides`

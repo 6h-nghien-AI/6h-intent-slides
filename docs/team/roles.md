@@ -1,15 +1,26 @@
 # Vai trò và cách làm việc
 
-## Phân công hiện tại (2026-12-17)
+## Phân công hiện tại (2026-12-18)
+
+Nhóm có **3 thành viên**.
 
 | GitHub | Vai |
 |---|---|
-| `@daohuuloc1405-sudo` | A + B + C (chung) |
-| `@nhthinh1110` | A + B + C (chung) |
+| `@daohuuloc1405-sudo` | chưa chốt |
+| `@nhthinh1110` | chưa chốt (tác giả spec New Gen Academic) |
+| thành viên thứ ba | chưa vào org |
 
-Chưa chia vai: cả hai cùng phụ trách mọi thư mục, mọi PR cần người còn lại duyệt
-(`.github/CODEOWNERS`). Ba vai bên dưới vẫn dùng để **phân loại việc** (nhãn Issue, mẫu PR).
-Khi muốn chia rõ, cập nhật bảng này và tách CODEOWNERS theo thư mục.
+Hiện mọi người cùng phụ trách mọi thư mục, mọi PR cần một người khác duyệt (`.github/CODEOWNERS`).
+
+**Đề xuất chia vai theo mốc v1** (`docs/roadmap.md`), chờ nhóm chốt:
+
+| Vai | Mốc chính |
+|---|---|
+| **A — Thiết kế** | M1 rút thành phần bố cục từ slide mẫu, M3 duyệt từng cách thể hiện |
+| **B — Engine** | M0 thử đường ra Canva (làm đầu tiên), dựng deck, render, kiểm tra tràn chữ |
+| **C — Nội dung & chất lượng** | M2 bảng ý + đối chiếu ngược, `qa-checklist`, M4–M5 chạy report thật |
+
+Khi chốt, cập nhật bảng trên và tách CODEOWNERS theo thư mục.
 
 ## Hợp đồng chung giữa A và B
 
