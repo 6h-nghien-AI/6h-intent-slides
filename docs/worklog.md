@@ -21,9 +21,9 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 - Roadmap theo mốc M0–M5; `private/` vào `.gitignore` cho dữ liệu mẫu
 - PR #1, #2 đã merge. Đồng bộ các file còn lại theo 0003: README (cấu trúc), engine, skills, evals, grammar,
   roles (3 vai theo pipeline mới), mẫu PR (thêm ô "không có dữ liệu riêng tư"), mẫu báo lỗi, CODEOWNERS, CONTRIBUTING
-- Đã mời thành viên thứ ba vào org
+- Đã mời thành viên thứ ba (`@itskoi-thefish`) vào org, thêm vào CODEOWNERS
 
-**Việc tiếp theo:** thêm tên GitHub thành viên thứ ba vào CODEOWNERS, chốt vai, bắt đầu M0 (thử đường ra Canva).
+**Việc tiếp theo:** chốt vai cho 3 người, bắt đầu M0 (thử đường ra Canva).
 
 ## 2026-12-17
 **Quyết định**

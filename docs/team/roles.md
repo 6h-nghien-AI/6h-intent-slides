@@ -8,7 +8,7 @@ Nhóm có **3 thành viên**.
 |---|---|
 | `@daohuuloc1405-sudo` | chưa chốt |
 | `@nhthinh1110` | chưa chốt (tác giả spec New Gen Academic) |
-| thành viên thứ ba | đã được mời vào org — cập nhật tên GitHub khi nhận lời |
+| `@itskoi-thefish` | chưa chốt |
 
 Khi chưa chốt vai, mọi người cùng phụ trách mọi thư mục; mọi PR cần một người khác duyệt (`.github/CODEOWNERS`).
 Khi chốt, cập nhật bảng trên và tách CODEOWNERS theo thư mục.
