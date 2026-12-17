@@ -1,9 +1,16 @@
-# engine/ — Đọc, dựng và xem trước .pptx (vai B)
+# engine/ — Dựng deck và đưa lên Canva (vai B)
+
+Theo quyết định 0003: đầu vào là report + **template của người dùng**, đầu ra trên **Canva**.
 
 Dự kiến:
-- Đọc .pptx: nội dung từng slide, slide master, layout, màu, font (python-pptx)
-- Renderer cho từng cách thể hiện, đọc spec từ `grammar/` theo `schema/`
-- Render ảnh xem trước (vd. LibreOffice → PNG)
-- Tính dấu vân tay bố cục cho bộ lập nhịp
+- **Đọc template** của người dùng: màu, font, lưới, các layout có sẵn
+- **Dựng PPTX** theo storyboard: chữ và bảng là object sửa được; mỗi cách thể hiện là một renderer
+  đọc spec từ `grammar/` theo `schema/`
+- **Đưa lên Canva:** import PPTX; chart tạo bằng **Claude in Chrome** trên Canva, hoặc vẽ bằng shape
+- **Soát lỗi:** render ảnh xem trước, kiểm tra tràn chữ, đè, khoảng trống, nhịp lặp khung
+- Mang theo `sources` (mã ý) của từng phần tử để chạy đối chiếu ngược (`docs/design/content-fidelity.md`)
 
-Chưa có code — bắt đầu sau khi chốt schema (Tuần 1).
+**Làm đầu tiên — M0** (`docs/roadmap.md`): thử 3 slide (chữ dày, bảng, chart bằng shape) import vào Canva,
+thử tạo chart bằng Claude in Chrome, đo giới hạn element. Kết quả M0 quyết định cách viết phần còn lại.
+
+Chưa có code.

@@ -5,7 +5,7 @@
 > Phiên bản 0.2 — 2026-12-18 (thêm 3 ý định từ spec, đánh dấu ✚0.2). Chủ sở hữu: vai **A**.
 
 Mỗi ý định có `id` (tiếng Anh, dùng trong code/schema) và tên tiếng Việt.
-Đánh dấu **[MVP]** cho 8 ý định làm trước.
+Đánh dấu **[MVP]** cho 8 ý định chọn trước quyết định 0003 — sẽ chọn lại ở M1 theo slide mẫu academic.
 
 ## A. Định lượng — dữ liệu nói gì
 

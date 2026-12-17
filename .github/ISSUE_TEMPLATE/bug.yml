@@ -19,9 +19,9 @@ body:
     id: steps
     attributes:
       label: Các bước tái hiện
-      description: Lệnh đã chạy, deck đã dùng (chỉ đính kèm deck được phép chia sẻ công khai)
+      description: Đã làm gì, ở bước nào trong 8 bước, report đã dùng. Repo công khai — chỉ đính kèm report trong examples/ hoặc mô tả lại, không đính kèm report/deck của nhóm.
   - type: input
     id: env
     attributes:
       label: Môi trường
-      description: AI đang dùng (Claude Code, Codex, Cursor…), hệ điều hành, phiên bản
+      description: AI đang dùng (vd. Claude), Canva Free hay Pro, trình duyệt, hệ điều hành
