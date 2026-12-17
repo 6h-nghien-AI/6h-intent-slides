@@ -8,3 +8,6 @@ Thumbs.db
 out/
 previews/
 desktop.ini
+
+# Dữ liệu mẫu riêng tư (slide mẫu, report, deck của nhóm) — không bao giờ commit
+private/

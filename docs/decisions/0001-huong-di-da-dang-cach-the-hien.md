@@ -1,7 +1,7 @@
 # 0001 — Hướng đi: đa dạng cách thể hiện theo ý nghĩa nội dung
 
 - Ngày: 2026-12-14
-- Trạng thái: **Đã chốt**
+- Trạng thái: **Đã chốt** — đầu vào/đầu ra được thay bởi [0003](0003-v1-report-academic-canva.md); phần lõi giữ nguyên
 
 ## Bối cảnh
 

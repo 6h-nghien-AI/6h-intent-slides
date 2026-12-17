@@ -13,7 +13,7 @@
     "avoid_when": { "type": "array", "items": { "type": "string" } },
     "delivery": {
       "type": "array",
-      "items": { "enum": ["projected", "read", "print"] },
+      "items": { "enum": ["present", "read"] },
       "description": "Bối cảnh phù hợp; bỏ trống = mọi bối cảnh"
     },
     "slots": {

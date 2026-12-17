@@ -1,7 +1,8 @@
 # Danh mục ý định (intent taxonomy)
 
 > Nguồn tham khảo: Visual Vocabulary (Financial Times) cho dữ liệu, nguyên tắc Minto cho lập luận,
-> Duarte cho kể chuyện. Phiên bản 0.1 — 2026-12-14. Chủ sở hữu: vai **A**.
+> Duarte cho kể chuyện; spec New Gen Academic (11 bộ slide mẫu của nhóm).
+> Phiên bản 0.2 — 2026-12-18 (thêm 3 ý định từ spec, đánh dấu ✚0.2). Chủ sở hữu: vai **A**.
 
 Mỗi ý định có `id` (tiếng Anh, dùng trong code/schema) và tên tiếng Việt.
 Đánh dấu **[MVP]** cho 8 ý định làm trước.
@@ -35,6 +36,9 @@ Mỗi ý định có `id` (tiếng Anh, dùng trong code/schema) và tên tiến
 | `funnel` | Phễu / thu hẹp dần |
 | `matrix-2x2` | Ma trận hai trục |
 | `conditional` | Phụ thuộc / điều kiện (nếu… thì…) |
+| `named-framework` | ✚0.2 Framework có tên (SWOT, PESTEL, VRIO, BANT, 4P, Porter…) — hình dạng layout đi theo đúng cấu trúc của framework |
+| `customer-journey` | ✚0.2 Hành trình khách hàng — hàng là persona, cột là giai đoạn |
+| `campaign-phases` | ✚0.2 Campaign / kế hoạch nhiều giai đoạn — ma trận phase × hạng mục |
 
 ## C. Lập luận — thuyết phục
 
@@ -83,8 +87,9 @@ Mỗi ý định có `id` (tiếng Anh, dùng trong code/schema) và tên tiến
 
 ## Hai chiều tách riêng khỏi ý định
 
-1. **Bối cảnh trình bày** (`delivery`): `projected` (chiếu khi nói) · `read` (gửi tự đọc) · `print` (in).
-   Cùng ý định nhưng chiếu thì thoáng, gửi đọc thì chi tiết hơn.
+1. **Chế độ độ dày** (`delivery`): `present` (đứng thuyết trình, chiếu màn hình) · `read` (nộp file, người chấm tự đọc).
+   Cùng ý định nhưng Present thì thoáng, Read thì chi tiết hơn. Skill luôn hỏi; mặc định `present`.
+   Không đặt ngưỡng cứng về số từ / cỡ chữ (quyết định 0003).
 2. **Ý chính / ý phụ:** mỗi slide có `primary_intent` + tối đa 1 `secondary_intent`.
    Từ 3 ý định ngang nhau trở lên → skill **đề xuất tách slide**.
 

@@ -1,9 +1,10 @@
 # intent-slides
 
-Skill cài vào AI (Claude, Codex, Cursor…) giúp **hoàn thiện slide thuyết trình có sẵn** bằng cách
-chọn **cách thể hiện theo ý nghĩa nội dung** — không bốc bố cục từ catalog — và giữ nguyên bộ nhận diện của người dùng.
+Skill cài vào AI (bắt đầu với Claude) biến **full report** thành **deck trên Canva** cho thuyết trình học thuật
+và case competition: **không mất ý**, chọn **cách thể hiện theo ý nghĩa nội dung** — không bốc bố cục từ catalog —
+và theo đúng **template của người dùng**.
 
-> *Đổi cách thể hiện, không đổi bộ nhận diện.*
+> *Đúng ý trước, đẹp sau. Đổi cách thể hiện, không đổi bộ nhận diện.*
 
 Trạng thái: **đang thiết kế** — chưa dùng được. License: [MIT](LICENSE).
 
@@ -12,6 +13,9 @@ Trạng thái: **đang thiết kế** — chưa dùng được. License: [MIT](L
 | Muốn biết | Đọc |
 |---|---|
 | Vì sao làm hướng này | [docs/decisions/0001-huong-di-da-dang-cach-the-hien.md](docs/decisions/0001-huong-di-da-dang-cach-the-hien.md) |
+| Phạm vi v1 | [docs/decisions/0003-v1-report-academic-canva.md](docs/decisions/0003-v1-report-academic-canva.md) |
+| Quy trình 3 cổng duyệt | [docs/design/workflow.md](docs/design/workflow.md) |
+| Giữ ý & đối chiếu ngược | [docs/design/content-fidelity.md](docs/design/content-fidelity.md) |
 | Đối thủ & khoảng trống | [docs/research/2026-12-landscape.md](docs/research/2026-12-landscape.md) |
 | Danh mục ý định | [docs/design/intents.md](docs/design/intents.md) |
 | Ai làm gì, quy trình git | [docs/team/roles.md](docs/team/roles.md) |
