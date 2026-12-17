@@ -3,11 +3,11 @@
 - Ngày: 2026-12-18
 - Trạng thái: **Đã chốt**
 - Thay một phần cho: `0001` (đầu vào và đầu ra). Phần lõi của 0001 — chọn cách thể hiện theo ý nghĩa nội dung, nhịp deck — **giữ nguyên**.
-- Nguồn: spec "Skill làm slide New Gen Academic" của Thịnh (2026-12-14, lưu ngoài repo vì có thông tin riêng).
+- Nguồn: spec "Skill làm slide New Gen Academic" của @nhthinh1110 (2026-12-14, lưu ngoài repo vì có thông tin riêng).
 
 ## Bối cảnh
 
-0001 chọn đầu vào là deck .pptx có sẵn. Spec của Thịnh, rút ra từ 11 bộ slide thật của nhóm,
+0001 chọn đầu vào là deck .pptx có sẵn. Spec của @nhthinh1110, rút ra từ 11 bộ slide thật của nhóm,
 đi tới cùng nguyên tắc chọn layout theo quan hệ giữa các ý, nhưng với đầu vào là report và có người dùng thật
 (bài môn học, case competition). Nhóm quyết định lấy hướng của spec làm v1.
 

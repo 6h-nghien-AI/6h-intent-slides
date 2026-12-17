@@ -5,8 +5,12 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-18 (tối)
+- Thêm spec tổng hợp cho cả nhóm: `docs/spec/intent-slides-spec-v1.docx` (+ script tạo lại `build-spec.js`)
+- Đổi tên thật thành tên GitHub trong các file công khai; xoá tên thật khỏi metadata của file Word
+
 ## 2026-12-18
-**Quyết định** (gộp spec New Gen Academic của Thịnh → `docs/decisions/0003`)
+**Quyết định** (gộp spec New Gen Academic (@nhthinh1110) → `docs/decisions/0003`)
 - Đầu vào: full report / full content · màu theo template người dùng · đầu ra trên Canva · bắt đầu với academic
 - Ngữ pháp ghép từ thành phần, rút phần lớn từ slide mẫu
 - Giữ quy tắc A/B/C, phát triển cơ chế đối chiếu ngược · giữ 3 cổng duyệt

@@ -13,8 +13,9 @@
 - [ ] Thêm mô tả + topics cho repo (hộp thoại web báo lỗi khi lưu — tạm bỏ qua)
 
 ## Tuần 1 — Chốt phạm vi v1 (đang ở đây)
-- [x] Gộp spec New Gen Academic của Thịnh → quyết định 0003
-- [ ] Mời Khôi vào org, chốt vai cho 3 người (`docs/team/roles.md`)
+- [x] Gộp spec New Gen Academic (@nhthinh1110) → quyết định 0003
+- [x] Mời `@itskoi-thefish` vào org
+- [ ] Chốt vai cho 3 người (`docs/team/roles.md`)
 - [ ] Cả nhóm chốt `schema/representation.schema.json` v1
 - [ ] Gom slide mẫu vào `private/` (không commit), chọn 30–40 slide tiêu biểu
 
