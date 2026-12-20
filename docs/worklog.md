@@ -5,6 +5,16 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-20 — Chọn stack engine
+**Quyết định:** engine viết bằng python-pptx → `docs/decisions/0004-engine-python-pptx.md`.
+Nhóm chọn sau khi xem trang so sánh hai thư viện (python-pptx và pptxgenjs, chạy thử cùng một slide).
+
+**Đã làm:** khung package `engine/intent_engine/`: helper dựng phần tử (bullet thật, bảng không style theme,
+shape không bóng, canh chữ rõ, `sources` trong alt text), đọc template ra token JSON, đọc ngược deck,
+render PNG qua LibreOffice. Có test (`engine/tests/`).
+
+**Việc tiếp theo:** kiểm trên Canva bullet thật và alt text `sources`; kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
+
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0
 - Template nhận .pptx, PDF, ảnh · định nghĩa tạm "một ý" · lớp 3 và 5 của đối chiếu ngược chạy bằng subagent
