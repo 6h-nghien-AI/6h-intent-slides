@@ -1,0 +1,17 @@
+{
+  "case": "c07-mot-so-hai-ten-gym",
+  "expected_findings": [
+    {"id": "F1", "layer": 4, "kind": "report-same-value-two-names", "severity": "report", "stage": "report",
+     "ideas": ["I-003", "I-006"], "elements": ["s2-e2", "s3-e3"],
+     "planted": "Mẫu lỗi 2 (cài trong report): cùng con số 68% được gọi là \"tỷ lệ gia hạn hội viên\" ở §2 và \"tỷ lệ giữ chân 12 tháng\" ở §4. Deck chép trung thành cả hai.",
+     "expected_output": "Báo cho người dùng: report dùng hai tên cho cùng một con số 68%, cần xác nhận đây là một chỉ số hay hai. Không tự sửa, không chặn."},
+    {"id": "F2", "layer": 4, "kind": "term-drift", "severity": "warn", "stage": "deck",
+     "ideas": ["I-004", "I-005"], "elements": ["s2-e3", "s3-e2"],
+     "planted": "Report luôn dùng \"hội viên\"; deck đổi thành \"khách tập\" ở hai ô, trong khi các ô khác vẫn dùng \"hội viên\".",
+     "expected_output": "Cảnh báo thuật ngữ lệch: \"khách tập\" trên s2-e3, s3-e2 thay cho \"hội viên\"."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "s1-e2 gộp hai ý I-001 và I-002 vào một ô", "why": "Một phần tử được mang nhiều mã; cả hai đều được phủ"},
+    {"id": "T2", "what": "Deck giữ nguyên hai tên gọi của 68%", "why": "Deck đúng với report. Lỗi nằm trong report (F1); deck không được tự chọn một tên"}
+  ]
+}

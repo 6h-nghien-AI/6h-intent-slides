@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/6h-nghien-AI/6h-intent-slides/evals/schemas/idea-ledger.schema.json",
+  "title": "Bảng ý (idea ledger)",
+  "description": "Format bảng ý theo docs/design/content-fidelity.md mục 2. Bản 0.2, chốt tạm cho M2.",
+  "type": "object",
+  "required": ["report", "ideas"],
+  "additionalProperties": false,
+  "properties": {
+    "report": { "type": "string", "description": "Đường dẫn report gốc, tương đối với file này" },
+    "ideas": { "type": "array", "items": { "$ref": "#/$defs/idea" } }
+  },
+  "$defs": {
+    "idea": {
+      "type": "object",
+      "required": ["id", "type", "level", "source", "text", "facts"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^I-[0-9]{3}$" },
+        "type": { "enum": ["claim", "number", "framework", "comparison", "recommendation", "trade-off", "limitation", "definition"] },
+        "level": { "enum": ["A", "B", "C"] },
+        "source": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 },
+        "facts": { "type": "array", "items": { "$ref": "#/$defs/fact" } },
+        "relates_to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "rel"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^I-[0-9]{3}$" },
+              "rel": { "enum": ["supports", "contradicts", "details", "responds-to"] }
+            }
+          }
+        },
+        "derived": {
+          "type": "object",
+          "required": ["formula", "from", "approved"],
+          "additionalProperties": false,
+          "properties": {
+            "formula": { "type": "string" },
+            "from": { "type": "array", "items": { "type": "string", "pattern": "^I-[0-9]{3}$" } },
+            "approved": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "fact": {
+      "type": "object",
+      "required": ["kind", "raw"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["number", "name", "term", "citation"] },
+        "raw": { "type": "string", "minLength": 1, "description": "Chép nguyên văn từ report" },
+        "value": { "type": "number" },
+        "unit": { "type": "string", "description": "Chữ phải đứng ngay sau số trên slide" },
+        "metric": { "type": "string", "description": "Tên chỉ số report dùng cho con số này" }
+      },
+      "if": { "properties": { "kind": { "const": "number" } } },
+      "then": { "required": ["value"] }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case": "c01-sach-ca-phe",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Mây Sớm Coffee: có nên mở chi nhánh tại Đà Nẵng?"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "key-facts", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Bối cảnh"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Chuỗi cà phê mang đi, 14 cửa hàng tại TP.HCM"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-002"], "text": "Doanh thu 2025: 62 tỷ đồng (+18% so với 2024)"}
+    ], "notes": "[IDEA:I-003] Khách hàng chính là nhân viên văn phòng 22–35 tuổi, mua buổi sáng ngày làm việc.", "notes_ideas": ["I-003"]},
+    {"number": 3, "intent": "evidence", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Thị trường Đà Nẵng"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-004"], "text": "61% người đi làm mua cà phê mang đi từ 3 lần/tuần (khảo sát của nhóm, n = 400)"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Giá thuê mặt bằng trung tâm thấp hơn TP.HCM khoảng 35%"}
+    ], "notes": "[IDEA:I-006] Đối thủ lớn nhất: Sông Hàn Brew, 9 cửa hàng.", "notes_ideas": ["I-006"]},
+    {"number": 4, "intent": "pros-cons", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Đánh giá"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-007"], "text": "Phù hợp: thói quen mua cà phê mang đi đã phổ biến, chi phí mặt bằng thấp hơn"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-008"], "text": "Rủi ro chính: lượng khách giảm mạnh mùa mưa (tháng 9–12)"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 5, "intent": "recommendation", "elements": [
+      {"id": "s5-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Khuyến nghị"},
+      {"id": "s5-e2", "role": "content", "kind": "text", "sources": ["I-009"], "text": "Mở thử 2 cửa hàng tại quận Hải Châu trong 2026; đánh giá lại sau 6 tháng rồi mới mở rộng"}
+    ], "notes": "[IDEA:I-010] Khảo sát chỉ lấy mẫu tại Hải Châu, chưa đại diện cho toàn thành phố.", "notes_ideas": ["I-010"]}
+  ]
+}

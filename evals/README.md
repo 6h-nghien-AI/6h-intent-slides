@@ -14,5 +14,6 @@ Tiêu chí cho một deck (chốt dần qua M2–M5):
 | **Khoảng trống** | Không có mảng trống lớn vô chủ đích | Nên đạt |
 | **Công sửa tay** | Không quá 2 vòng sửa sau bản đầu | Nên đạt |
 
-Ca kiểm thử dùng report tự viết trong `examples/`. Report thật của nhóm chạy trong `private/`, chỉ ghi kết quả ở đây
+Ca kiểm thử dùng report tự viết trong `examples/` (10 ca đối chiếu ngược, xem `examples/README.md`).
+`python evals/check_cases.py` kiểm đáp án của bộ ca; `schemas/idea-ledger.schema.json` là format bảng ý. Report thật của nhóm chạy trong `private/`, chỉ ghi kết quả ở đây
 (không ghi nội dung).
