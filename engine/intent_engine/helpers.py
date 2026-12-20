@@ -3,8 +3,9 @@
 Mỗi hàm sửa sẵn một lỗi đã biết, để renderer không phải nhớ:
 
 - Bullet thật (``a:buChar``): python-pptx không có API, phải ghi XML.
-- Cấp 2 không dựa vào thụt lề: Canva bỏ ``marL`` khi import (M0), nên cấp 2 dùng ký tự
-  bullet khác và cỡ chữ nhỏ hơn. ``marL`` vẫn ghi để PowerPoint hiển thị đúng.
+- Cấp 2: với bullet thật, Canva đọc thành list lồng nhau, giữ thụt lề và cỡ chữ (kiểm 2026-12-20;
+  M0 mất thụt lề vì bullet là ký tự gõ tay). Canva tự đổi ký tự cấp 2 thành ``◦``, nên engine
+  dùng sẵn ``◦`` để PPTX và Canva trông giống nhau.
 - Bảng: tắt style mặc định của theme (nền xanh, sọc hàng), tự tô hàng đầu nếu cần.
 - Shape: tắt bóng đổ kế thừa từ theme, luôn ghi canh lề ngang và dọc (Canva canh trái
   chữ trong shape nếu không ghi rõ, M0).
@@ -24,6 +25,7 @@ from pptx.oxml.ns import qn
 from pptx.util import Pt
 
 SOURCES_PREFIX = "sources:"
+ALT_TEXT_LIMIT = 250  # Canva cắt alt text dài hơn 250 ký tự
 # Style bảng "No Style, No Grid" có sẵn trong PowerPoint
 NO_STYLE_TABLE = "{2D5ABB26-0587-4C30-8999-92F81FD0307C}"
 
@@ -46,7 +48,7 @@ class Bullet:
     level: int = 0  # 0 hoặc 1
 
 
-BULLET_CHARS = ("•", "–")
+BULLET_CHARS = ("•", "◦")
 LEVEL_2_SCALE = 0.875  # cỡ chữ cấp 2 so với cấp 1
 
 
@@ -59,7 +61,10 @@ def set_sources(shape, sources: Iterable[str] | None) -> None:
     ids = [s.strip() for s in (sources or []) if s and s.strip()]
     if not ids:
         return
-    shape._element._nvXxPr.cNvPr.set("descr", SOURCES_PREFIX + " " + ", ".join(ids))
+    descr = SOURCES_PREFIX + " " + ", ".join(ids)
+    if len(descr) > ALT_TEXT_LIMIT:
+        raise ValueError(f"sources dài {len(descr)} ký tự, Canva chỉ giữ {ALT_TEXT_LIMIT}. Tách phần tử ra.")
+    shape._element._nvXxPr.cNvPr.set("descr", descr)
 
 
 def get_sources(shape) -> list[str]:

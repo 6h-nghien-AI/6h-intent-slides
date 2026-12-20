@@ -26,14 +26,15 @@ Render cần LibreOffice (`soffice`) và poppler (`pdftoppm`) trong PATH.
 | `intent_engine/readback.py` | Đọc ngược deck cho đối chiếu lớp 1 (phủ) và 2 (dữ kiện); `idea_coverage()` trả mã ý → slide |
 | `intent_engine/render.py` | LibreOffice → PDF → PNG |
 | `tests/` | Deck mẫu 1 slide (số liệu tự đặt) và test cho từng phần |
+| `checks/build_canva_check.py` | Dựng deck 3 slide để import vào Canva kiểm bullet, alt text, slide mẫu |
 | `m0/` | Script và kết quả thử import Canva (PR #6) |
 
 ## Quy ước rút ra từ M0
 
 `helpers.py` đã làm sẵn những điều sau, renderer không cần tự nhớ:
 
-- **Bullet thật** (`buChar`). Canva bỏ thụt lề (`marL`), nên cấp 2 dùng ký tự `–` và chữ nhỏ hơn 12,5% để vẫn
-  phân biệt được sau khi import.
+- **Bullet thật** (`buChar`). Canva đọc thành list lồng nhau, giữ thụt lề cấp 2 và cỡ chữ (cấp 2 nhỏ hơn 12,5%).
+  Canva tự đổi ký tự cấp 2 thành `◦`, nên engine dùng sẵn `◦`.
 - **Canh chữ trong shape luôn ghi rõ** (mặc định giữa, giữa), vì Canva canh trái nếu không ghi.
 - **Bảng không dùng style theme**: tắt sọc hàng và màu mặc định, kẻ viền và tô hàng đầu theo tham số.
 - **Shape và đường không bóng đổ** kế thừa từ theme; màu đường ghi rõ.
@@ -44,9 +45,25 @@ Render cần LibreOffice (`soffice`) và poppler (`pdftoppm`) trong PATH.
 Ảnh LibreOffice không giống hệt Canva: dùng để bắt tràn chữ, chồng phần tử, khoảng trống,
 không thay được bước xem trên Canva.
 
+## Kết quả kiểm trên Canva (2026-12-20)
+
+Deck dựng bằng `checks/build_canva_check.py`, import bằng tay vào Canva, soát bằng Claude in Chrome.
+
+| Phần tử | Kết quả | Ghi chú |
+|---|---|---|
+| Bullet thật 2 cấp | giữ được | Thành list lồng nhau của Canva, sửa được. Thụt lề cấp 2 và thụt lề treo khi xuống dòng còn nguyên |
+| Cỡ chữ cấp 2 | giữ được | Tỉ lệ cấp 2 / cấp 1 vẫn 0,875 |
+| Ký tự bullet | giới hạn | Cấp 1 còn `•`. Cấp 2 bị Canva đổi `–` thành `◦` (đã đổi engine sang `◦`) |
+| Alt text `sources` | giữ được | Đủ trên textbox, shape, bảng, ở cả 3 slide. Phần tử không có mã thì không có alt text. Canva giới hạn alt text 250 ký tự |
+| Notes `[IDEA:..]` | giữ được | Như M0. Canva giới hạn notes 5000 ký tự |
+| Chữ canh giữa trong shape | giữ được | Lỗi canh trái của M0 hết khi ghi canh lề rõ |
+| Bóng shape, style bảng | giữ được | Không bóng, bảng đúng màu và viền, ô gộp còn |
+
+Hệ quả: mã ý đi theo deck sang Canva được bằng alt text (câu hỏi mở trong `content-fidelity.md` mục 5).
+Một phần tử nên mang tối đa khoảng 30 mã ý để vừa 250 ký tự.
+
 ## Việc tiếp theo
 
-1. Kiểm trên Canva: bullet thật (`buChar`) và alt text `sources` có còn sau khi import không.
-2. Kiểm tràn chữ tự động từ readback + kích thước khung (ước lượng số dòng theo cỡ chữ).
-3. Renderer đầu tiên theo `grammar/` khi schema v1 chốt: đọc `regions` tỉ lệ, áp lên layout của template.
-4. Hàm dựng deck từ storyboard JSON (chờ định dạng storyboard của M2).
+1. Kiểm tràn chữ tự động từ readback + kích thước khung (ước lượng số dòng theo cỡ chữ).
+2. Renderer đầu tiên theo `grammar/` khi schema v1 chốt: đọc `regions` tỉ lệ, áp lên layout của template.
+3. Hàm dựng deck từ storyboard JSON (chờ định dạng storyboard của M2).

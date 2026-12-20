@@ -24,7 +24,7 @@ def test_bullets_are_real_and_level2_differs(deck):
     prs = Presentation(str(deck))
     paras = _shape(prs, "bullets").text_frame.paragraphs
     chars = [p._p.pPr.find(qn("a:buChar")).get("char") for p in paras]
-    assert chars == ["•", "–", "•"]
+    assert chars == ["•", "◦", "•"]
     sizes = [p.runs[0].font.size for p in paras]
     assert sizes[1] < sizes[0]
 
@@ -83,3 +83,12 @@ def test_line_and_box_have_effect_ref_zero(deck):
         assert ref is None or ref.get("idx") == "0"
     kinds = {e["name"]: e["kind"] for e in read_deck(deck)["slides"][0]["elements"]}
     assert kinds["axis"] == "line"
+
+
+def test_sources_over_canva_alt_text_limit_raises():
+    from pptx.util import Inches
+    from intent_engine.helpers import add_text
+    prs = Presentation()
+    s = prs.slides.add_slide(prs.slide_layouts[6])
+    with pytest.raises(ValueError):
+        add_text(s, Inches(1), Inches(1), Inches(2), Inches(1), "x", sources=[f"I-{i:03d}" for i in range(40)])

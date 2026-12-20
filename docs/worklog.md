@@ -13,7 +13,9 @@ Nhóm chọn sau khi xem trang so sánh hai thư viện (python-pptx và pptxgen
 shape không bóng, canh chữ rõ, `sources` trong alt text), đọc template ra token JSON, đọc ngược deck,
 render PNG qua LibreOffice. Có test (`engine/tests/`).
 
-**Việc tiếp theo:** kiểm trên Canva bullet thật và alt text `sources`; kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
+**Kiểm trên Canva:** bullet thật giữ được thụt lề và cỡ chữ cấp 2 (Canva đổi ký tự cấp 2 thành `◦`); alt text `sources` còn đủ trên textbox, shape, bảng (giới hạn 250 ký tự). Chi tiết trong `engine/README.md`.
+
+**Việc tiếp theo:** kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
 
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0
