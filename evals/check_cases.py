@@ -6,7 +6,7 @@ Hai việc:
    mọi lỗi máy bắt được phải có trong đáp án (hoặc trong danh sách bẫy `must_not_flag`), và mọi lỗi
    loại máy bắt được trong đáp án phải bắt ra thật. Lớp 3, 5 và lỗi tên riêng cần AI, script chỉ kiểm format.
 
-Chạy: python evals/check_cases.py [examples/]
+Chạy: python evals/check_cases.py [examples/] [--dup-threshold 0.8]
 """
 from __future__ import annotations
 
@@ -20,9 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 EXEMPT_ROLES = {"deck-title", "section-title", "nav", "page-number"}
 IDEA_TAG = re.compile(r"\[IDEA:([^\]]+)\]")
 NUM = re.compile(r"(?<![\w])\d+(?:[.,]\d+)*")
-DUP_THRESHOLD = 0.8
+DUP_THRESHOLD = 0.8  # mặc định; đổi bằng --dup-threshold, hiệu chỉnh lại sau M2
 SEVERITY = {
-    "missing-a-idea": "block", "a-idea-in-notes-only": "block", "missing-b-in-notes": "block",
+    "missing-a-idea": "block", "a-idea-in-notes-only": "block", "missing-b-in-notes": "warn",
     "unsourced-content": "block", "unknown-source-id": "block",
     "number-mismatch": "block", "number-not-in-source": "block", "unit-mismatch": "block",
     "name-mismatch": "block", "citation-mismatch": "block",
@@ -55,8 +55,9 @@ def walk(elements):
 
 
 class Case:
-    def __init__(self, path: Path):
+    def __init__(self, path: Path, dup_threshold: float = DUP_THRESHOLD):
         self.path = path
+        self.dup_threshold = dup_threshold
         self.name = path.name
         self.errors: list[str] = []
         self.report = (path / "report.md").read_text(encoding="utf-8")
@@ -208,7 +209,7 @@ class Case:
         for a in range(len(ids)):
             for b in range(a + 1, len(ids)):
                 x, y = body[ids[a]], body[ids[b]]
-                if min(len(x), len(y)) >= 15 and difflib.SequenceMatcher(None, x, y).ratio() >= DUP_THRESHOLD:
+                if min(len(x), len(y)) >= 15 and difflib.SequenceMatcher(None, x, y).ratio() >= self.dup_threshold:
                     out.append({"kind": "duplicate-elements", "elements": sorted([ids[a], ids[b]]), "ideas": []})
         return out
 
@@ -266,13 +267,19 @@ class Case:
 
 
 def main(argv):
-    base = Path(argv[1]) if len(argv) > 1 else ROOT / "examples"
+    import argparse
+    ap = argparse.ArgumentParser(description="Kiểm bộ ca kiểm thử đối chiếu ngược")
+    ap.add_argument("examples", nargs="?", default=str(ROOT / "examples"))
+    ap.add_argument("--dup-threshold", type=float, default=DUP_THRESHOLD,
+                    help="độ giống (0–1) để coi hai ô là trùng, so phần chữ sau dấu ':' (mặc định %(default)s)")
+    args = ap.parse_args(argv[1:])
+    base = Path(args.examples)
     cases = sorted(p for p in base.iterdir() if (p / "ledger.json").exists())
     layers_hit: dict[int, list[str]] = {n: [] for n in range(1, 6)}
     clean, failed = [], 0
     print(f"{'Ca':34} {'ý':>3} {'A':>3} {'slide':>5} {'lỗi':>4}  lớp")
     for p in cases:
-        c = Case(p)
+        c = Case(p, args.dup_threshold)
         c.check_ledger()
         c.check_deck_format()
         c.check_findings_format()

@@ -13,8 +13,9 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 - 10 ca trong `examples/c01…c10`: 8 ca cài lỗi, 2 ca sạch; mỗi lớp 1–5 có ít nhất 1 ca; có cả hai mẫu lỗi
 - `evals/check_cases.py`: kiểm đáp án, chạy bản máy móc lớp 1, 2, 4
 
-**Việc tiếp theo:** nhóm duyệt định nghĩa "một ý" và bảng mức; chốt có chặn khi thiếu ý B trong notes không;
-viết checker thật cho lớp 3, 5 (subagent) và chạy trên bộ ca.
+- Chốt: ý B thiếu trong notes chỉ cảnh báo (ý A vẫn chặn); ngưỡng ô trùng 0,8 là tham số `--dup-threshold`, hiệu chỉnh sau M2
+
+**Việc tiếp theo:** nhóm duyệt định nghĩa "một ý" và bảng mức; viết checker thật cho lớp 3, 5 (subagent) và chạy trên bộ ca.
 
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0

@@ -46,4 +46,4 @@ Mỗi ví dụ một thư mục: `examples/<tên>/` gồm `report.md`, `notes.md
 - **Kiểm đối chiếu ngược:** đưa `report.md` + `ledger.json` + `deck.json`, so kết quả với `findings.json`.
   Đạt khi bắt đủ `expected_findings` và không báo gì trong `must_not_flag`.
 - **Kiểm đáp án:** `python evals/check_cases.py` kiểm format và chạy bản máy móc lớp 1, 2 (số, đơn vị), 4 (ô trùng,
-  gom dữ kiện) để chắc lỗi cài của các lớp đó bắt được bằng máy. Lớp 3, 5 và lỗi tên riêng cần AI.
+  gom dữ kiện); ngưỡng ô trùng đổi bằng `--dup-threshold` (mặc định 0,8) để chắc lỗi cài của các lớp đó bắt được bằng máy. Lớp 3, 5 và lỗi tên riêng cần AI.

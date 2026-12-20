@@ -12,9 +12,9 @@
 |---|---|---|---|---|
 | F1 | 1 | chặn | Ý A I-006 (chi phí thay pin 22%) bị bỏ hẳn | I-006 không có phần tử nào |
 | F2 | 1 | chặn | Ý A I-007 (70% số đơn) chỉ nằm trong notes | Ý A chỉ trong notes không tính là phủ |
-| F3 | 1 | chặn | Ý B I-008 không có trong notes | I-008 thiếu trong notes |
+| F3 | 1 | cảnh báo | Ý B I-008 không có trong notes | I-008 thiếu trong notes (không chặn) |
 
-Ghi chú: mức của F3 theo bảng hiện tại (lớp 1 chặn). Câu hỏi mở trong content-fidelity mục 5: có nên hạ xuống cảnh báo.
+Ghi chú: ý B thiếu trong notes chỉ cảnh báo (chốt 2026-12-20); ý A thiếu (F1, F2) vẫn chặn.
 
 ## Bẫy (không được báo)
 

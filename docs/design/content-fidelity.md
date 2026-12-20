@@ -88,13 +88,15 @@ lớp 3–5 cần AI đánh giá.
 
 **Kết quả:** một bảng đối chiếu (ý → slide → kết luận → ghi chú).
 Lỗi lớp 1–2 và "đổi nghĩa" ở lớp 3 **chặn** việc giao deck; còn lại là cảnh báo để người dùng xem.
+Ngoại lệ: ý B thiếu trong notes chỉ **cảnh báo** (chốt 2026-12-20, theo tinh thần ngưỡng mềm của spec v1.1); ý A thiếu vẫn chặn.
 Mâu thuẫn trong chính report (lớp 4) chỉ báo, không tự sửa.
 
 Mức của từng loại lỗi (dùng trong `findings.json` của ca kiểm thử):
 
 | Lớp | Loại (`kind`) | Mức |
 |---|---|---|
-| 1 | `missing-a-idea` · `a-idea-in-notes-only` · `missing-b-in-notes` · `unsourced-content` · `unknown-source-id` | chặn |
+| 1 | `missing-a-idea` · `a-idea-in-notes-only` · `unsourced-content` · `unknown-source-id` | chặn |
+| 1 | `missing-b-in-notes` | cảnh báo |
 | 2 | `number-mismatch` · `number-not-in-source` · `unit-mismatch` · `name-mismatch` · `citation-mismatch` | chặn |
 | 3 | `meaning-changed` · `added-content` | chặn |
 | 3 | `clause-dropped` · `overstated` · `understated` | cảnh báo |
@@ -119,7 +121,8 @@ lỗi cài vào bắt được bằng máy.
 
 - [x] Một "ý" nhỏ tới mức nào? → mục 2.2 (tạm, xem lại sau M2)
 - [ ] Mang `sources` theo deck sang Canva bằng cách nào? (speaker notes, hay một file đi kèm)
-- [ ] Ngưỡng độ giống để coi hai ô là trùng? (ca kiểm thử tạm dùng 0,8 trên phần chữ sau dấu `:`)
+- [x] Ngưỡng độ giống để coi hai ô là trùng? → tạm 0,8 trên phần chữ sau dấu `:`, là tham số cấu hình
+  (`--dup-threshold` của `evals/check_cases.py`); hiệu chỉnh lại theo kết quả M2
 - [ ] Lượt AI độc lập ở lớp 3 và 5 có cần dùng model / phiên khác không?
 - [x] Viết bộ ca kiểm thử tổng hợp (report ngắn có cài sẵn lỗi) để đo cơ chế này. → mục 4
-- [ ] Ý B thiếu trong notes nên chặn (như hiện tại) hay chỉ cảnh báo?
+- [x] Ý B thiếu trong notes nên chặn hay chỉ cảnh báo? → chỉ cảnh báo (2026-12-20)
