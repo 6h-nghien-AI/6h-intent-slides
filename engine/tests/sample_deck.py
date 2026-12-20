@@ -16,6 +16,11 @@ from intent_engine.helpers import (Bullet, TextStyle, add_box, add_bullets, add_
 def build(path) -> None:
     prs = Presentation()
     prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
+    add_sample_slide(prs)
+    prs.save(str(path))
+
+
+def add_sample_slide(prs) -> None:
     s = prs.slides.add_slide(prs.slide_layouts[6])
     add_text(s, Inches(0.5), Inches(0.3), Inches(12), Inches(0.7), "Thị trường đồ thể thao Việt Nam",
              TextStyle(size=28, bold=True), sources=["I-001"], name="title")
@@ -41,4 +46,3 @@ def build(path) -> None:
     add_box(s, Inches(7.3), Inches(1.2), Inches(4.8), Inches(0.5), shape=MSO_SHAPE.ROUNDED_RECTANGLE,
             fill="E0E7FF", text="Thị phần 2024", style=TextStyle(size=14, bold=True), name="chart-title")
     set_notes(s, "[IDEA:I-005] Ý mức B đọc khi thuyết trình.")
-    prs.save(str(path))
