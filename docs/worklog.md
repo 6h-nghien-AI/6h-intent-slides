@@ -5,6 +5,15 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-20
+- M0 xong: `engine/m0/build_m0.py` dựng 4 file PPTX test (3 slide lõi × 2 font, mật độ 50/100/200 element, deck 36 slide)
+- Import tay vào Canva (connector Canva không nhận PPTX qua upload), soát bằng Claude in Chrome
+- Giữ được: dấu tiếng Việt, bảng thật có gộp ô, chart bằng shape sửa được, speaker notes + mã `[IDEA:..]`, 200 element, 36 slide
+- Giới hạn: mất thụt lề bullet cấp 2 (marL), Be Vietnam Pro bị đổi thành "Be Vietnam", chữ trong shape canh trái
+- Kết luận: v1 giao Canva là chính. Bảng kết quả ở `engine/m0/README.md`
+
+**Việc tiếp theo:** kiểm bullet thật và cỡ chữ sau import, thử chart native bằng Claude in Chrome, chọn stack engine (0004).
+
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0
 - Template nhận .pptx, PDF, ảnh · định nghĩa tạm "một ý" · lớp 3 và 5 của đối chiếu ngược chạy bằng subagent
