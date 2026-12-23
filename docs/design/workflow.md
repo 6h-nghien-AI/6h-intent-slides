@@ -7,7 +7,7 @@
 | # | Bước | Đầu ra | Cổng |
 |---|---|---|---|
 | 1 | Người dùng đưa **full report / full content** + **template** của họ | | |
-| 2 | AI hỏi brief: mục đích, số slide, chế độ **Present / Read**, ngôn ngữ | Brief | |
+| 2 | AI hỏi brief: mục đích, số slide, chế độ **Present / Read**, ngôn ngữ, kiểu citation (`source_line` mặc định / `point`, quyết định 0005) | Brief | |
 | 3 | **Bảng ý + content**: đánh số ý, gắn mức A/B/C, ý nào vào slide nào, ý nào bị bỏ | Bảng ý (`content-fidelity.md`) | **Duyệt 1** |
 | 4 | **Storyboard**: mỗi slide một thông điệp, ý định chính/phụ, cách thể hiện, figure, nguồn ý | Storyboard + đối chiếu ngược lần 1 | **Duyệt 2** |
 | 5 | **Làm thử 3 slide** trên template của người dùng | 3 slide trên Canva | **Duyệt 3** |
