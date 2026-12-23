@@ -22,7 +22,7 @@ Người dùng chọn chế độ ở bước brief. **Không chọn thì dùng 
 | Trường hợp | Viết |
 |---|---|
 | Một tác giả | `(Nguyen 2024)` |
-| Hai tác giả | `(Nguyen & Tran 2024)` |
+| Hai tác giả | `(Nguyen and Tran 2024)` |
 | Từ ba tác giả | `(Nguyen et al. 2024)` |
 | Nhiều nguồn trong một dòng | `(Nguyen 2024; Tran 2023)` |
 | Không có năm | `(Nguyen n.d.)` |
