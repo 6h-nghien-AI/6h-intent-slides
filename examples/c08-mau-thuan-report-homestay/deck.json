@@ -1,0 +1,26 @@
+{
+  "case": "c08-mau-thuan-report-homestay",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Mái Hiên Homestay: tăng doanh thu ngoài mùa cao điểm"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "6 homestay tại Sa Pa"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "kpi", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Hiện trạng"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-002"], "text": "Công suất phòng trung bình 2025: 72%"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-004"], "text": "Cao điểm tháng 9–11; ngoài thời gian này nhiều phòng bỏ trống"}
+    ], "notes": "[IDEA:I-003] Khách quốc tế chiếm 45% lượt khách.", "notes_ideas": ["I-003"]},
+    {"number": 3, "intent": "insight", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Phân tích"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Công suất phòng trung bình chỉ 58% năm 2025: nhiều phòng trống ngoài mùa cao điểm"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Khảo sát 120 khách: khách mùa thấp điểm rất nhạy cảm về giá"}
+    ], "notes": "[IDEA:I-009] Khảo sát chỉ làm trong tháng 10.", "notes_ideas": ["I-009"]},
+    {"number": 4, "intent": "recommendation", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-007"], "text": "Tăng giá phòng 15% vào mùa thấp điểm để bù doanh thu mất do phòng trống"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-008"], "text": "Bán gói lưu trú dài ngày cho người làm việc từ xa vào mùa thấp điểm"}
+    ], "notes": "", "notes_ideas": []}
+  ]
+}

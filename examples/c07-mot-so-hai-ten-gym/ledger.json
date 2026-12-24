@@ -1,0 +1,29 @@
+{
+  "report": "report.md",
+  "ideas": [
+    {"id": "I-001", "type": "claim", "level": "A", "source": "§1, vế 1",
+     "text": "FitNhà có 11 phòng tập tại Hà Nội và Hải Phòng.",
+     "facts": [{"kind": "name", "raw": "FitNhà"}, {"kind": "number", "raw": "11 phòng tập", "value": 11, "unit": "phòng tập"}, {"kind": "name", "raw": "Hà Nội"}, {"kind": "name", "raw": "Hải Phòng"}]},
+    {"id": "I-002", "type": "number", "level": "A", "source": "§1, vế 2",
+     "text": "FitNhà có 8.500 hội viên đang hoạt động.",
+     "facts": [{"kind": "number", "raw": "8.500 hội viên", "value": 8500, "unit": "hội viên"}, {"kind": "term", "raw": "hội viên"}]},
+    {"id": "I-003", "type": "number", "level": "A", "source": "§2 đoạn 1",
+     "text": "Sau khi áp dụng gói tập theo năm, tỷ lệ gia hạn hội viên đạt 68%.",
+     "facts": [{"kind": "number", "raw": "68%", "value": 68, "unit": "%", "metric": "tỷ lệ gia hạn hội viên"}, {"kind": "term", "raw": "hội viên"}]},
+    {"id": "I-004", "type": "claim", "level": "A", "source": "§2 đoạn 2",
+     "text": "Hội viên tập ít nhất 2 buổi mỗi tuần trong tháng đầu có khả năng gia hạn cao hơn rõ rệt.",
+     "facts": [{"kind": "number", "raw": "2 buổi", "value": 2, "unit": "buổi"}, {"kind": "term", "raw": "Hội viên"}], "relates_to": [{"id": "I-007", "rel": "supports"}]},
+    {"id": "I-005", "type": "comparison", "level": "A", "source": "§3",
+     "text": "Chi phí thu hút một hội viên mới là 1,1 triệu đồng, gấp khoảng 4 lần chi phí giữ chân một hội viên cũ.",
+     "facts": [{"kind": "number", "raw": "1,1 triệu đồng", "value": 1.1, "unit": "triệu"}, {"kind": "number", "raw": "4 lần", "value": 4, "unit": "lần"}, {"kind": "term", "raw": "hội viên"}]},
+    {"id": "I-006", "type": "comparison", "level": "A", "source": "§4",
+     "text": "Tỷ lệ giữ chân 12 tháng năm 2025 là 68%, cao hơn mức 55% của năm 2024.",
+     "facts": [{"kind": "number", "raw": "12 tháng", "value": 12, "unit": "tháng"}, {"kind": "number", "raw": "2025", "value": 2025}, {"kind": "number", "raw": "68%", "value": 68, "unit": "%", "metric": "tỷ lệ giữ chân 12 tháng 2025"}, {"kind": "number", "raw": "55%", "value": 55, "unit": "%", "metric": "tỷ lệ giữ chân 12 tháng 2024"}, {"kind": "number", "raw": "2024", "value": 2024}]},
+    {"id": "I-007", "type": "recommendation", "level": "A", "source": "§5",
+     "text": "Tập trung huấn luyện viên vào hội viên mới trong tháng đầu để tăng số buổi tập.",
+     "facts": [{"kind": "term", "raw": "hội viên"}]},
+    {"id": "I-008", "type": "limitation", "level": "B", "source": "§6",
+     "text": "Số liệu chỉ lấy từ hệ thống đặt lịch, không tính hội viên tập mà không đặt lịch.",
+     "facts": []}
+  ]
+}

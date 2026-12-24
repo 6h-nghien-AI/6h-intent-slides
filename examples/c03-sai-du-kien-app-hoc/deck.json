@@ -1,0 +1,26 @@
+{
+  "case": "c03-sai-du-kien-app-hoc",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "LinguaNhanh: chiến lược tăng trưởng"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Ứng dụng học tiếng Anh giao tiếp cho người đi làm, ra mắt 2023"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "kpi", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Năm 2025"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-002"], "text": "210.000 người dùng hoạt động hằng tháng, gấp 3 lần năm 2024"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-003"], "text": "Doanh thu 2025: 8,1 tỷ đồng"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 3, "intent": "before-after", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Thử nghiệm luyện nói với AI"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-004"], "text": "Giữ chân sau 30 ngày: 24% → 30% (+6%)"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Chi phí máy chủ: 450 tỷ đồng/năm"}
+    ], "notes": "[IDEA:I-008] Thử nghiệm chỉ 8 tuần, chưa đo được giữ chân dài hạn.", "notes_ideas": ["I-008"]},
+    {"number": 4, "intent": "recommendation", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Đối tác và khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Đang thử chương trình sinh viên cùng Trường Đại học Kinh tế TP.HCM"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-007"], "text": "Đưa luyện nói vào gói trả phí thay vì miễn phí, vì chi phí máy chủ tăng theo số người dùng"}
+    ], "notes": "", "notes_ideas": []}
+  ]
+}
