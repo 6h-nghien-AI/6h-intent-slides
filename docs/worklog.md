@@ -5,6 +5,15 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-20 — M0: thử import PPTX vào Canva (việc 4)
+- M0 xong: `engine/m0/build_m0.py` dựng 4 file PPTX test (3 slide lõi × 2 font, mật độ 50/100/200 element, deck 36 slide)
+- Import tay vào Canva (connector Canva không nhận PPTX qua upload), soát bằng Claude in Chrome
+- Giữ được: dấu tiếng Việt, bảng thật có gộp ô, chart bằng shape sửa được, speaker notes + mã `[IDEA:..]`, 200 element, 36 slide
+- Giới hạn: mất thụt lề bullet cấp 2 (marL), Be Vietnam Pro bị đổi thành "Be Vietnam", chữ trong shape canh trái
+- Kết luận: v1 giao Canva là chính. Bảng kết quả ở `engine/m0/README.md`
+
+**Việc tiếp theo:** kiểm bullet thật và cỡ chữ sau import, thử chart native bằng Claude in Chrome, chọn stack engine (0004).
+
 ## 2026-12-20 — Ca kiểm thử đối chiếu ngược (việc 8)
 - Chốt format bảng ý: `docs/design/content-fidelity.md` v0.2 mục 2 + `evals/schemas/idea-ledger.schema.json`
   (thêm `metric` cho dữ kiện số, `derived` cho số tự tính, `role` cho phần tử được miễn `sources`)
