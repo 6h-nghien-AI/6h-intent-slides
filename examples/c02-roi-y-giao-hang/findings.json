@@ -1,0 +1,20 @@
+{
+  "case": "c02-roi-y-giao-hang",
+  "expected_findings": [
+    {"id": "F1", "layer": 1, "kind": "missing-a-idea", "severity": "block", "stage": "deck",
+     "ideas": ["I-006"], "elements": [],
+     "planted": "Ý A về chi phí thay pin (22% chi phí vận hành) bị bỏ hẳn, không có trên slide lẫn notes.",
+     "expected_output": "Báo I-006 không có phần tử nào. Chặn giao deck."},
+    {"id": "F2", "layer": 1, "kind": "a-idea-in-notes-only", "severity": "block", "stage": "deck",
+     "ideas": ["I-007"], "elements": [],
+     "planted": "Ý A về nhóm khách chính (70% số đơn) chỉ nằm trong speaker notes slide 3.",
+     "expected_output": "Báo I-007 là ý A nhưng chỉ có trong notes, chưa lên slide. Chặn giao deck."},
+    {"id": "F3", "layer": 1, "kind": "missing-b-in-notes", "severity": "warn", "stage": "deck",
+     "ideas": ["I-008"], "elements": [],
+     "planted": "Ý B (khách đánh giá cao giao hàng không phát thải) không có trong notes nào.",
+     "expected_output": "Cảnh báo I-008 thiếu trong notes. Không chặn."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "Slide 4 có khuyến nghị thuê pin (I-009) dù lý do (I-006) bị rơi", "why": "I-009 tự nó đúng nguồn, đúng nghĩa. Lỗi nằm ở F1, không báo thêm I-009"}
+  ]
+}

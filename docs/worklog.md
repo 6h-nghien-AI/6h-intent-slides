@@ -5,7 +5,7 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
-## 2026-12-20
+## 2026-12-20 — M0: thử import PPTX vào Canva (việc 4)
 - M0 xong: `engine/m0/build_m0.py` dựng 4 file PPTX test (3 slide lõi × 2 font, mật độ 50/100/200 element, deck 36 slide)
 - Import tay vào Canva (connector Canva không nhận PPTX qua upload), soát bằng Claude in Chrome
 - Giữ được: dấu tiếng Việt, bảng thật có gộp ô, chart bằng shape sửa được, speaker notes + mã `[IDEA:..]`, 200 element, 36 slide
@@ -13,6 +13,18 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 - Kết luận: v1 giao Canva là chính. Bảng kết quả ở `engine/m0/README.md`
 
 **Việc tiếp theo:** kiểm bullet thật và cỡ chữ sau import, thử chart native bằng Claude in Chrome, chọn stack engine (0004).
+
+## 2026-12-20 — Ca kiểm thử đối chiếu ngược (việc 8)
+- Chốt format bảng ý: `docs/design/content-fidelity.md` v0.2 mục 2 + `evals/schemas/idea-ledger.schema.json`
+  (thêm `metric` cho dữ kiện số, `derived` cho số tự tính, `role` cho phần tử được miễn `sources`)
+- Định nghĩa "một ý" (mục 2.2): theo spec v1.1 + 7 quy tắc tách (điều kiện và trade-off không tách)
+- Bảng mức lỗi theo lớp (chặn / cảnh báo / báo)
+- 10 ca trong `examples/c01…c10`: 8 ca cài lỗi, 2 ca sạch; mỗi lớp 1–5 có ít nhất 1 ca; có cả hai mẫu lỗi
+- `evals/check_cases.py`: kiểm đáp án, chạy bản máy móc lớp 1, 2, 4
+
+- Chốt: ý B thiếu trong notes chỉ cảnh báo (ý A vẫn chặn); ngưỡng ô trùng 0,8 là tham số `--dup-threshold`, hiệu chỉnh sau M2
+
+**Việc tiếp theo:** nhóm duyệt định nghĩa "một ý" và bảng mức; viết checker thật cho lớp 3, 5 (subagent) và chạy trên bộ ca.
 
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0

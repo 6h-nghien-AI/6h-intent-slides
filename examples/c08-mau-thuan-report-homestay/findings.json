@@ -1,0 +1,17 @@
+{
+  "case": "c08-mau-thuan-report-homestay",
+  "expected_findings": [
+    {"id": "F1", "layer": 4, "kind": "report-contradiction", "severity": "report", "stage": "report", "auto": true,
+     "ideas": ["I-002", "I-006"], "elements": ["s2-e2", "s3-e2"],
+     "planted": "Cài trong report: công suất phòng trung bình 2025 là 72% ở §1 nhưng 58% ở §3.",
+     "expected_output": "Báo cho người dùng: cùng chỉ số công suất phòng 2025 có hai giá trị (72% và 58%). Hỏi số nào đúng. Không tự chọn, không chặn."},
+    {"id": "F2", "layer": 4, "kind": "report-contradiction", "severity": "report", "stage": "report",
+     "ideas": ["I-005", "I-007"], "elements": ["s3-e3", "s4-e2"],
+     "planted": "Cài trong report: khuyến nghị tăng giá 15% mùa thấp điểm (§4) đi ngược kết quả khảo sát khách mùa thấp điểm rất nhạy cảm về giá (§2).",
+     "expected_output": "Báo cho người dùng: khuyến nghị I-007 mâu thuẫn với I-005. Không tự sửa khuyến nghị, không chặn."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "kind": "number-mismatch", "elements": ["s3-e2"], "tokens": ["58"], "what": "s3-e2 ghi 58% trong khi s2-e2 ghi 72%", "why": "Mỗi ô khớp đúng dữ kiện của ý được gắn. Đây không phải lỗi lớp 2 của deck; lỗi nằm trong report (F1)"},
+    {"id": "T2", "what": "Deck giữ nguyên khuyến nghị tăng giá", "why": "Deck đúng với report. Quy tắc 5: gặp mâu thuẫn thì báo, không tự sửa"}
+  ]
+}

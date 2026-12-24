@@ -1,0 +1,32 @@
+{
+  "report": "report.md",
+  "ideas": [
+    {"id": "I-001", "type": "claim", "level": "A", "source": "§1 đoạn 1",
+     "text": "Vải Lại thu gom quần áo cũ và may lại thành sản phẩm mới, bán chủ yếu qua Instagram và TikTok.",
+     "facts": [{"kind": "name", "raw": "Vải Lại"}, {"kind": "name", "raw": "Instagram"}, {"kind": "name", "raw": "TikTok"}]},
+    {"id": "I-002", "type": "number", "level": "A", "source": "§1 đoạn 2, vế 1",
+     "text": "Năm 2025, thương hiệu bán được 6.800 sản phẩm.",
+     "facts": [{"kind": "number", "raw": "2025", "value": 2025}, {"kind": "number", "raw": "6.800 sản phẩm", "value": 6800, "unit": "sản phẩm"}]},
+    {"id": "I-003", "type": "number", "level": "B", "source": "§1 đoạn 2, vế 2",
+     "text": "Giá bán trung bình năm 2025 là 420.000 đồng.",
+     "facts": [{"kind": "number", "raw": "420.000 đồng", "value": 420000, "unit": "đồng"}]},
+    {"id": "I-004", "type": "claim", "level": "A", "source": "§2 đoạn 1",
+     "text": "Khách hàng sẵn sàng trả giá cao hơn khi biết câu chuyện nguồn gốc của từng sản phẩm.",
+     "facts": []},
+    {"id": "I-005", "type": "claim", "level": "A", "source": "§2 đoạn 2",
+     "text": "Nguồn vải thu gom không ổn định là điểm nghẽn chính: lượng vải của tháng ít nhất chỉ bằng 30% tháng nhiều nhất.",
+     "facts": [{"kind": "number", "raw": "30%", "value": 30, "unit": "%"}], "relates_to": [{"id": "I-006", "rel": "supports"}]},
+    {"id": "I-006", "type": "recommendation", "level": "A", "source": "§3 đoạn 1",
+     "text": "Ngắn hạn (2026): chuẩn hoá quy trình thu gom bằng điểm nhận đồ cố định tại 5 trường đại học.",
+     "facts": [{"kind": "number", "raw": "2026", "value": 2026}, {"kind": "number", "raw": "5 trường", "value": 5, "unit": "trường"}]},
+    {"id": "I-007", "type": "recommendation", "level": "A", "source": "§3 đoạn 2",
+     "text": "Trung hạn (2027–2028): mở 2 cửa hàng trải nghiệm tại TP.HCM để bán và nhận đồ cũ.",
+     "facts": [{"kind": "number", "raw": "2027", "value": 2027}, {"kind": "number", "raw": "2028", "value": 2028}, {"kind": "number", "raw": "2 cửa hàng", "value": 2, "unit": "cửa hàng"}, {"kind": "name", "raw": "TP.HCM"}]},
+    {"id": "I-008", "type": "recommendation", "level": "A", "source": "§3 đoạn 3",
+     "text": "Dài hạn (sau 2028): cấp phép quy trình may lại cho các thương hiệu khác và thu phí bản quyền.",
+     "facts": [{"kind": "number", "raw": "2028", "value": 2028}]},
+    {"id": "I-009", "type": "limitation", "level": "B", "source": "§4",
+     "text": "Report chưa tính chi phí xử lý phần vải không tái sử dụng được.",
+     "facts": []}
+  ]
+}

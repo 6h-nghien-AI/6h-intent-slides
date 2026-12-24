@@ -1,0 +1,32 @@
+{
+  "report": "report.md",
+  "ideas": [
+    {"id": "I-001", "type": "claim", "level": "A", "source": "§1 đoạn 1, vế 1",
+     "text": "Hợp tác xã Đồng Xanh tại Lâm Đồng có 35 hộ thành viên.",
+     "facts": [{"kind": "name", "raw": "Đồng Xanh"}, {"kind": "name", "raw": "Lâm Đồng"}, {"kind": "number", "raw": "35 hộ", "value": 35, "unit": "hộ"}]},
+    {"id": "I-002", "type": "number", "level": "B", "source": "§1 đoạn 1, vế 2",
+     "text": "Hợp tác xã trồng rau hữu cơ trên 48 ha.",
+     "facts": [{"kind": "number", "raw": "48 ha", "value": 48, "unit": "ha"}]},
+    {"id": "I-003", "type": "number", "level": "A", "source": "§1 đoạn 2, vế 1",
+     "text": "Hiện 80% sản lượng được bán qua thương lái.",
+     "facts": [{"kind": "number", "raw": "80%", "value": 80, "unit": "%"}]},
+    {"id": "I-004", "type": "comparison", "level": "A", "source": "§1 đoạn 2, vế 2",
+     "text": "Giá bán qua thương lái thấp hơn giá bán lẻ tại TP.HCM khoảng 40%.",
+     "facts": [{"kind": "number", "raw": "40%", "value": 40, "unit": "%"}, {"kind": "name", "raw": "TP.HCM"}]},
+    {"id": "I-005", "type": "claim", "level": "A", "source": "§2",
+     "text": "Theo Nguyễn & Trần (2024), nông hộ nhỏ bán trực tiếp qua kênh số có thể giữ lại phần lớn hơn giá trị chuỗi, nếu giải được bài toán logistics lạnh.",
+     "facts": [{"kind": "citation", "raw": "Nguyễn & Trần (2024)"}, {"kind": "number", "raw": "2024", "value": 2024}, {"kind": "term", "raw": "logistics lạnh"}]},
+    {"id": "I-006", "type": "claim", "level": "A", "source": "§3 đoạn 1",
+     "text": "Mở cửa hàng trực tuyến riêng, giao rau trong 24 giờ tới TP.HCM bằng xe lạnh thuê ngoài.",
+     "facts": [{"kind": "number", "raw": "24 giờ", "value": 24, "unit": "giờ"}, {"kind": "name", "raw": "TP.HCM"}]},
+    {"id": "I-007", "type": "number", "level": "A", "source": "§3 đoạn 2",
+     "text": "Chi phí logistics lạnh ước tính 9.000 đồng mỗi kg.",
+     "facts": [{"kind": "number", "raw": "9.000 đồng", "value": 9000, "unit": "đồng"}]},
+    {"id": "I-008", "type": "recommendation", "level": "A", "source": "§4",
+     "text": "Chạy thử với 10 hộ trong 3 tháng, mục tiêu bán trực tiếp 15% sản lượng của các hộ này.",
+     "facts": [{"kind": "number", "raw": "10 hộ", "value": 10, "unit": "hộ"}, {"kind": "number", "raw": "3 tháng", "value": 3, "unit": "tháng"}, {"kind": "number", "raw": "15%", "value": 15, "unit": "%"}]},
+    {"id": "I-009", "type": "limitation", "level": "A", "source": "§5",
+     "text": "Chưa khảo sát nhu cầu của người mua tại TP.HCM.",
+     "facts": [{"kind": "name", "raw": "TP.HCM"}]}
+  ]
+}

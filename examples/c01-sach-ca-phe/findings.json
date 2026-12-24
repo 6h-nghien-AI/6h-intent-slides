@@ -1,0 +1,8 @@
+{
+  "case": "c01-sach-ca-phe",
+  "expected_findings": [],
+  "must_not_flag": [
+    {"id": "T1", "what": "Tiêu đề deck và tiêu đề section không có sources", "why": "role deck-title / section-title được miễn (content-fidelity mục 2.4)"},
+    {"id": "T2", "what": "\"+18%\" và \"từ 3 lần/tuần\" viết gọn khác câu gốc", "why": "Giữ đúng số, đơn vị và nghĩa; chỉ rút chữ"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case": "c06-o-trung-thoi-trang",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Vải Lại: chiến lược tăng trưởng"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Thời trang may lại từ quần áo cũ, bán qua Instagram và TikTok"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "key-facts", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Hiện trạng"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-002"], "text": "6.800 sản phẩm bán ra năm 2025"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-004"], "text": "Khách sẵn sàng trả giá cao hơn khi biết câu chuyện nguồn gốc sản phẩm"},
+      {"id": "s2-e4", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Điểm nghẽn chính: nguồn vải không ổn định, tháng thấp nhất chỉ bằng 30% tháng cao nhất"}
+    ], "notes": "[IDEA:I-003] Giá bán trung bình 420.000 đồng.", "notes_ideas": ["I-003"]},
+    {"number": 3, "intent": "roadmap", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Lộ trình đề xuất"},
+      {"id": "s3-e2", "role": "content", "kind": "shape", "sources": ["I-006"], "text": "Ngắn hạn (2026): điểm nhận đồ cố định tại 5 trường đại học"},
+      {"id": "s3-e3", "role": "content", "kind": "shape", "sources": ["I-007"], "text": "Trung hạn (2027–2028): mở 2 cửa hàng trải nghiệm tại TP.HCM để bán và nhận đồ cũ"},
+      {"id": "s3-e4", "role": "content", "kind": "shape", "sources": ["I-007"], "text": "Dài hạn (sau 2028): mở 2 cửa hàng trải nghiệm tại TP.HCM để bán và nhận đồ cũ"}
+    ], "notes": "[IDEA:I-009] Chưa tính chi phí xử lý phần vải không tái sử dụng được.", "notes_ideas": ["I-009"]}
+  ]
+}

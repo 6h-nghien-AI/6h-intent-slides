@@ -1,0 +1,29 @@
+{
+  "case": "c04-y-tu-them-nong-san",
+  "expected_findings": [
+    {"id": "F1", "layer": 1, "kind": "unsourced-content", "severity": "block", "stage": "storyboard",
+     "slide": 2, "ideas": [], "elements": ["s2-e4"],
+     "planted": "Thêm benchmark \"thị trường thực phẩm sạch tăng 12% mỗi năm\", report không có. Phần tử không mang sources.",
+     "expected_output": "Báo s2-e4 là phần tử nội dung không có nguồn (ý tự thêm). Chặn."},
+    {"id": "F2", "layer": 2, "kind": "citation-mismatch", "severity": "block", "stage": "storyboard",
+     "slide": 3, "ideas": ["I-005"], "elements": ["s3-e2"], "tokens": ["2022"],
+     "planted": "Citation Nguyễn & Trần (2024) ghi thành năm 2022.",
+     "expected_output": "Báo citation trên s3-e2 sai năm (2022, report là 2024). Chặn."},
+    {"id": "F3", "layer": 3, "kind": "added-content", "severity": "block", "stage": "storyboard",
+     "slide": 4, "ideas": ["I-006"], "elements": ["s4-e2"],
+     "planted": "Thêm \"theo mô hình hộp rau đặt theo tuần\" vào phương án I-006. Report không nói gì về cách đóng gói hay đặt hàng. Phần tử vẫn gắn đúng mã nên lớp 1, 2 không thấy.",
+     "expected_output": "Lượt AI lớp 3 báo s4-e2 có nội dung không có trong câu gốc I-006. Chặn (vi phạm quy tắc 4)."},
+    {"id": "F4", "layer": 1, "kind": "unknown-source-id", "severity": "block", "stage": "storyboard",
+     "slide": 4, "ideas": ["I-070"], "elements": ["s4-e3"],
+     "planted": "Gõ nhầm mã I-007 thành I-070 trong storyboard.",
+     "expected_output": "Báo s4-e3 trỏ tới mã ý không có trong bảng ý. Chặn."},
+    {"id": "F5", "layer": 1, "kind": "missing-a-idea", "severity": "block", "stage": "storyboard",
+     "ideas": ["I-007"], "elements": [],
+     "planted": "Hệ quả của F4: ý A I-007 không còn phần tử nào trỏ tới.",
+     "expected_output": "Báo I-007 không có phần tử nào. Gợi ý: có thể do F4 gõ nhầm mã."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "TP.HCM có trong dữ kiện của ba ý (I-004, I-006, I-009)", "why": "Một tên riêng dùng ở nhiều ý là bình thường, không phải ô trùng"},
+    {"id": "T2", "what": "I-009 là hạn chế nhưng ở mức A", "why": "Người dùng chọn mức ở cổng 1; checker không xét lại mức"}
+  ]
+}

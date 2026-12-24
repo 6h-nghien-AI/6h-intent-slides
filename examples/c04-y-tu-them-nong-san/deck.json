@@ -1,0 +1,30 @@
+{
+  "case": "c04-y-tu-them-nong-san",
+  "stage": "storyboard",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Đồng Xanh: bán rau hữu cơ trực tuyến"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "problem", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Bối cảnh"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "35 hộ thành viên, rau hữu cơ tại Lâm Đồng"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-003", "I-004"], "text": "80% sản lượng bán qua thương lái, giá thấp hơn bán lẻ TP.HCM khoảng 40%"},
+      {"id": "s2-e4", "role": "content", "kind": "text", "sources": [], "text": "Thị trường thực phẩm sạch Việt Nam tăng 12% mỗi năm"}
+    ], "notes": "[IDEA:I-002] Diện tích canh tác 48 ha.", "notes_ideas": ["I-002"]},
+    {"number": 3, "intent": "theory", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Cơ sở lý thuyết"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Bán trực tiếp qua kênh số giúp nông hộ nhỏ giữ lại phần lớn hơn giá trị chuỗi, nếu giải được logistics lạnh (Nguyễn & Trần, 2022)"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 4, "intent": "solution", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Phương án"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Cửa hàng trực tuyến riêng, giao trong 24 giờ tới TP.HCM bằng xe lạnh thuê ngoài, theo mô hình hộp rau đặt theo tuần"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-070"], "text": "Logistics lạnh: khoảng 9.000 đồng/kg"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 5, "intent": "recommendation", "elements": [
+      {"id": "s5-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Khuyến nghị"},
+      {"id": "s5-e2", "role": "content", "kind": "text", "sources": ["I-008"], "text": "Chạy thử 10 hộ trong 3 tháng; mục tiêu bán trực tiếp 15% sản lượng của các hộ này"},
+      {"id": "s5-e3", "role": "content", "kind": "text", "sources": ["I-009"], "text": "Hạn chế: chưa khảo sát nhu cầu người mua tại TP.HCM"}
+    ], "notes": "", "notes_ideas": []}
+  ]
+}

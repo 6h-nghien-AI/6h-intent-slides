@@ -1,0 +1,17 @@
+{
+  "case": "c06-o-trung-thoi-trang",
+  "expected_findings": [
+    {"id": "F1", "layer": 4, "kind": "duplicate-elements", "severity": "warn", "stage": "deck",
+     "slide": 3, "ideas": ["I-007"], "elements": ["s3-e3", "s3-e4"],
+     "planted": "Mẫu lỗi 1: ô \"Dài hạn\" chép nguyên nội dung ô \"Trung hạn\" (kể cả sources), chỉ đổi nhãn.",
+     "expected_output": "Cảnh báo s3-e3 và s3-e4 trùng chữ (sau nhãn trước dấu ':')."},
+    {"id": "F2", "layer": 1, "kind": "missing-a-idea", "severity": "block", "stage": "deck",
+     "ideas": ["I-008"], "elements": [],
+     "planted": "Hệ quả của F1: ý dài hạn thật (cấp phép quy trình, thu phí bản quyền) không xuất hiện ở đâu.",
+     "expected_output": "Báo I-008 không có phần tử nào. Chặn. Gợi ý: ô s3-e4 mang nhãn dài hạn nhưng nội dung của I-007."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "s3-e4 có số 2028", "why": "2028 có trong dữ kiện I-007 (sources của ô), nên lớp 2 không thấy sai; lỗi thật là F1 + F2"},
+    {"id": "T2", "what": "Ba ô lộ trình cùng mẫu \"Nhãn (năm): …\"", "why": "So độ giống trên phần sau dấu ':' nên nhãn giống nhau không tính"}
+  ]
+}
