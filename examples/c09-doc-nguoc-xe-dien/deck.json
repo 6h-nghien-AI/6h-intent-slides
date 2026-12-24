@@ -1,0 +1,28 @@
+{
+  "case": "c09-doc-nguoc-xe-dien",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Xe Gió: mô hình kinh doanh pin"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Xe máy điện lắp ráp tại Bình Dương · 3.200 xe năm 2025"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "factors", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Các yếu tố"},
+      {"id": "s2-e2", "role": "content", "kind": "shape", "sources": ["I-002"], "text": "Giá"},
+      {"id": "s2-e3", "role": "content", "kind": "shape", "sources": ["I-003"], "text": "Pin ~40% giá xe"},
+      {"id": "s2-e4", "role": "content", "kind": "shape", "sources": ["I-002"], "text": "Trạm sạc"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 3, "intent": "comparison-table", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Hai phương án"},
+      {"id": "s3-e2", "role": "content", "kind": "table", "sources": ["I-004", "I-005", "I-006"],
+       "cells": [["", "Giá xe", "Chi phí khác"], ["Bán kèm", "28 triệu đồng", "—"], ["Thuê pin", "17 triệu đồng", "350.000 đồng/tháng; cần 45 tỷ đồng vốn lưu động năm đầu"]],
+       "text": " | Giá xe | Chi phí khác\nBán kèm | 28 triệu đồng | —\nThuê pin | 17 triệu đồng | 350.000 đồng/tháng; cần 45 tỷ đồng vốn lưu động năm đầu"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 4, "intent": "conclusion", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Kết luận"},
+      {"id": "s4-e2", "role": "content", "kind": "shape", "sources": ["I-007"], "text": "Thuê pin"},
+      {"id": "s4-e3", "role": "content", "kind": "shape", "sources": ["I-007"], "text": "Vốn lưu động"}
+    ], "notes": "[IDEA:I-008] Chưa tính rủi ro người thuê ngừng trả phí.", "notes_ideas": ["I-008"]}
+  ]
+}

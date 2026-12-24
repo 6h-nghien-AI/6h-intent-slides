@@ -1,0 +1,34 @@
+{
+  "case": "c10-sach-bay-ke-toan",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "SổGọn: kế hoạch tăng trưởng"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Phần mềm kế toán trên điện thoại cho hộ kinh doanh cá thể · 1.250 khách hàng trả phí"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "kpi", "elements": [
+      {"id": "s2-e0", "role": "nav", "kind": "text", "sources": [], "text": "1 Tổng quan · 2 Thị trường · 3 Kênh bán · 4 Khuyến nghị"},
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Kết quả 2025"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-002"], "text": "Doanh thu: 16 tỷ đồng"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-012"], "text": "Biên lợi nhuận gộp: 62,5%"},
+      {"id": "s2-e9", "role": "page-number", "kind": "text", "sources": [], "text": "2"}
+    ], "notes": "[IDEA:I-003] Giá vốn hàng bán 2025: 6 tỷ đồng. Biên gộp tính bằng (16 − 6) / 16.", "notes_ideas": ["I-003"]},
+    {"number": 3, "intent": "comparison-table", "elements": [
+      {"id": "s3-e0", "role": "nav", "kind": "text", "sources": [], "text": "1 Tổng quan · 2 Thị trường · 3 Kênh bán · 4 Khuyến nghị"},
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Thị trường"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Từ 2026, quy định mới về hoá đơn điện tử buộc nhiều hộ kinh doanh dùng phần mềm kế toán"},
+      {"id": "s3-e3", "role": "content", "kind": "table", "sources": ["I-007", "I-008"],
+       "cells": [["", "SổGọn", "Kế Toán Nhà"], ["Giá gói năm", "990.000 đồng", "1.490.000 đồng"], ["Dùng thử → trả phí", "20%", "không công bố"]],
+       "text": " | SổGọn | Kế Toán Nhà\nGiá gói năm | 990.000 đồng | 1.490.000 đồng\nDùng thử → trả phí | 20% | không công bố"},
+      {"id": "s3-e9", "role": "page-number", "kind": "text", "sources": [], "text": "3"}
+    ], "notes": "[IDEA:I-011] Giá đối thủ lấy từ trang web công khai, tháng 11/2025.", "notes_ideas": ["I-011"]},
+    {"number": 4, "intent": "recommendation", "elements": [
+      {"id": "s4-e0", "role": "nav", "kind": "text", "sources": [], "text": "1 Tổng quan · 2 Thị trường · 3 Kênh bán · 4 Khuyến nghị"},
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Kênh bán và khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-009"], "text": "Giới thiệu từ khách cũ mang về 20% khách hàng mới (2025)"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-010"], "text": "Tăng ngân sách chương trình giới thiệu trước khi quy định hoá đơn điện tử có hiệu lực"},
+      {"id": "s4-e9", "role": "page-number", "kind": "text", "sources": [], "text": "4"}
+    ], "notes": "", "notes_ideas": []}
+  ]
+}

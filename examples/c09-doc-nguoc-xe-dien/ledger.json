@@ -1,0 +1,29 @@
+{
+  "report": "report.md",
+  "ideas": [
+    {"id": "I-001", "type": "number", "level": "A", "source": "§1",
+     "text": "Xe Gió lắp ráp xe máy điện tại Bình Dương, bán 3.200 xe trong năm 2025.",
+     "facts": [{"kind": "name", "raw": "Xe Gió"}, {"kind": "name", "raw": "Bình Dương"}, {"kind": "number", "raw": "3.200 xe", "value": 3200, "unit": "xe"}, {"kind": "number", "raw": "2025", "value": 2025}]},
+    {"id": "I-002", "type": "claim", "level": "A", "source": "§2 đoạn 1",
+     "text": "Khảo sát 500 người có ý định mua xe điện cho thấy giá mua ban đầu là rào cản lớn nhất, xếp trên cả lo ngại về trạm sạc.",
+     "facts": [{"kind": "number", "raw": "500 người", "value": 500, "unit": "người"}], "relates_to": [{"id": "I-007", "rel": "supports"}]},
+    {"id": "I-003", "type": "number", "level": "A", "source": "§2 đoạn 2",
+     "text": "Pin chiếm khoảng 40% giá bán một chiếc xe.",
+     "facts": [{"kind": "number", "raw": "40%", "value": 40, "unit": "%"}], "relates_to": [{"id": "I-007", "rel": "supports"}]},
+    {"id": "I-004", "type": "comparison", "level": "A", "source": "§3 đoạn 1",
+     "text": "Phương án bán kèm: bán pin cùng xe như hiện nay, giá xe 28 triệu đồng.",
+     "facts": [{"kind": "number", "raw": "28 triệu đồng", "value": 28, "unit": "triệu"}]},
+    {"id": "I-005", "type": "comparison", "level": "A", "source": "§3 đoạn 2",
+     "text": "Phương án thuê pin: giá xe giảm còn 17 triệu đồng, người mua trả phí thuê pin 350.000 đồng mỗi tháng.",
+     "facts": [{"kind": "number", "raw": "17 triệu đồng", "value": 17, "unit": "triệu"}, {"kind": "number", "raw": "350.000 đồng", "value": 350000, "unit": "đồng"}]},
+    {"id": "I-006", "type": "trade-off", "level": "A", "source": "§3 đoạn 3",
+     "text": "Phương án thuê pin buộc Xe Gió cần thêm vốn lưu động để sở hữu pin, ước tính 45 tỷ đồng cho năm đầu.",
+     "facts": [{"kind": "number", "raw": "45 tỷ đồng", "value": 45, "unit": "tỷ"}]},
+    {"id": "I-007", "type": "recommendation", "level": "A", "source": "§4",
+     "text": "Xe Gió nên chọn mô hình thuê pin, vì nó đánh thẳng vào rào cản lớn nhất là giá mua ban đầu, và chấp nhận nhu cầu vốn lưu động cao hơn.",
+     "facts": [], "relates_to": [{"id": "I-006", "rel": "responds-to"}]},
+    {"id": "I-008", "type": "limitation", "level": "B", "source": "§5",
+     "text": "Report chưa tính rủi ro người thuê ngừng trả phí.",
+     "facts": []}
+  ]
+}

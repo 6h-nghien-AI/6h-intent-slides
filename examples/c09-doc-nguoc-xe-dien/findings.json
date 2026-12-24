@@ -1,0 +1,17 @@
+{
+  "case": "c09-doc-nguoc-xe-dien",
+  "expected_findings": [
+    {"id": "F1", "layer": 5, "also_layers": [3], "kind": "not-recoverable", "severity": "warn", "stage": "deck",
+     "slide": 4, "ideas": ["I-007"], "elements": ["s4-e2", "s4-e3"],
+     "planted": "Khuyến nghị chính rút thành hai nhãn \"Thuê pin\" và \"Vốn lưu động\". Người chỉ đọc deck không biết đây là lựa chọn, vì sao chọn, và \"vốn lưu động\" là cái giá phải chấp nhận hay một lợi ích.",
+     "expected_output": "Lượt đọc ngược (không xem report) tóm tắt deck không ra được \"nên chọn thuê pin vì giảm giá mua ban đầu, chấp nhận cần thêm vốn\". Cảnh báo I-007 không nhận ra được. Lớp 3 cũng có thể báo clause-dropped cho s4-e2."},
+    {"id": "F2", "layer": 5, "also_layers": [3], "kind": "not-recoverable", "severity": "warn", "stage": "deck",
+     "slide": 2, "ideas": ["I-002"], "elements": ["s2-e2", "s2-e4"],
+     "planted": "Luận điểm \"giá mua ban đầu là rào cản lớn nhất, xếp trên trạm sạc\" rút thành hai ô ngang hàng \"Giá\" và \"Trạm sạc\". Mất thứ hạng, mất chữ \"rào cản\", mất cỡ mẫu.",
+     "expected_output": "Lượt đọc ngược không nhận ra giá là rào cản lớn nhất. Cảnh báo I-002 không nhận ra được; đây cũng là lý do của khuyến nghị nên F1 nặng thêm."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "Bảng so sánh slide 3", "why": "Đủ số, đúng đơn vị, đúng nguồn; đọc ngược vẫn ra hai phương án và cái giá vốn lưu động"},
+    {"id": "T2", "what": "\"Pin ~40% giá xe\"", "why": "\"~\" giữ nghĩa \"khoảng\""}
+  ]
+}

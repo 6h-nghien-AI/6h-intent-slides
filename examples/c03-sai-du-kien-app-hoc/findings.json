@@ -1,0 +1,29 @@
+{
+  "case": "c03-sai-du-kien-app-hoc",
+  "expected_findings": [
+    {"id": "F1", "layer": 2, "kind": "number-not-in-source", "severity": "block", "stage": "deck",
+     "slide": 2, "ideas": ["I-002"], "elements": ["s2-e2"], "tokens": ["3", "2024"],
+     "planted": "Thêm \"gấp 3 lần năm 2024\": report không có số liệu năm 2024 cho người dùng.",
+     "expected_output": "Báo số lạ 3 và 2024 trên s2-e2, không khớp dữ kiện nào của I-002. Chặn."},
+    {"id": "F2", "layer": 2, "kind": "number-mismatch", "severity": "block", "stage": "deck",
+     "slide": 2, "ideas": ["I-003"], "elements": ["s2-e3"], "tokens": ["8,1"],
+     "planted": "Doanh thu 8,4 tỷ đồng chép sai thành 8,1 tỷ đồng.",
+     "expected_output": "Báo 8,1 không khớp 8,4 tỷ đồng của I-003. Chặn."},
+    {"id": "F3", "layer": 2, "kind": "unit-mismatch", "severity": "block", "stage": "deck",
+     "slide": 3, "ideas": ["I-004"], "elements": ["s3-e2"], "tokens": ["6"],
+     "planted": "\"tăng 6 điểm phần trăm\" thành \"+6%\" (24% → 30% là tăng 25% tương đối, không phải 6%).",
+     "expected_output": "Báo đơn vị của 6 sai: report là điểm phần trăm, slide ghi %. Chặn."},
+    {"id": "F4", "layer": 2, "kind": "unit-mismatch", "severity": "block", "stage": "deck",
+     "slide": 3, "ideas": ["I-005"], "elements": ["s3-e3"], "tokens": ["450"],
+     "planted": "450 triệu đồng thành 450 tỷ đồng.",
+     "expected_output": "Báo đơn vị của 450 sai: report là triệu, slide ghi tỷ. Chặn."},
+    {"id": "F5", "layer": 2, "kind": "name-mismatch", "severity": "block", "stage": "deck",
+     "slide": 4, "ideas": ["I-006"], "elements": ["s4-e2"],
+     "planted": "Tên đối tác \"Trường Đại học Kinh tế Quốc dân\" thành \"Trường Đại học Kinh tế TP.HCM\".",
+     "expected_output": "Báo tên riêng trên s4-e2 không khớp dữ kiện name của I-006. Chặn."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "30 xuất hiện hai lần trên s3-e2 (30 ngày và 30%)", "why": "Cả hai đều có trong dữ kiện I-004, đúng đơn vị"},
+    {"id": "T2", "what": "\"Năm 2025\" là tiêu đề section", "why": "role section-title được miễn"}
+  ]
+}

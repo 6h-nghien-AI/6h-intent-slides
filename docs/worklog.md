@@ -17,6 +17,18 @@ render PNG qua LibreOffice. Có test (`engine/tests/`).
 
 **Việc tiếp theo:** kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
 
+## 2026-12-20 — Ca kiểm thử đối chiếu ngược (việc 8)
+- Chốt format bảng ý: `docs/design/content-fidelity.md` v0.2 mục 2 + `evals/schemas/idea-ledger.schema.json`
+  (thêm `metric` cho dữ kiện số, `derived` cho số tự tính, `role` cho phần tử được miễn `sources`)
+- Định nghĩa "một ý" (mục 2.2): theo spec v1.1 + 7 quy tắc tách (điều kiện và trade-off không tách)
+- Bảng mức lỗi theo lớp (chặn / cảnh báo / báo)
+- 10 ca trong `examples/c01…c10`: 8 ca cài lỗi, 2 ca sạch; mỗi lớp 1–5 có ít nhất 1 ca; có cả hai mẫu lỗi
+- `evals/check_cases.py`: kiểm đáp án, chạy bản máy móc lớp 1, 2, 4
+
+- Chốt: ý B thiếu trong notes chỉ cảnh báo (ý A vẫn chặn); ngưỡng ô trùng 0,8 là tham số `--dup-threshold`, hiệu chỉnh sau M2
+
+**Việc tiếp theo:** nhóm duyệt định nghĩa "một ý" và bảng mức; viết checker thật cho lớp 3, 5 (subagent) và chạy trên bộ ca.
+
 ## 2026-12-18 (khuya)
 - Spec v1.1: `docs/spec/intent-slides-spec-v1.1.docx` (sửa trong `build-spec.js`), dựa trên góp ý cho v1.0
 - Template nhận .pptx, PDF, ảnh · định nghĩa tạm "một ý" · lớp 3 và 5 của đối chiếu ngược chạy bằng subagent

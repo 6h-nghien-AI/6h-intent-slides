@@ -1,0 +1,29 @@
+{
+  "case": "c05-doi-nghia-vi-dien-tu",
+  "expected_findings": [
+    {"id": "F1", "layer": 3, "kind": "meaning-changed", "severity": "block", "stage": "deck",
+     "slide": 2, "ideas": ["I-002", "I-003"], "elements": ["s2-e2"],
+     "planted": "Đảo nghĩa: report nói phí thấp KHÔNG phải lý do chính, lý do chính là tích hợp sẵn. Slide nói phí thấp là lý do chính, tích hợp chỉ là phụ.",
+     "expected_output": "Báo s2-e2 đổi nghĩa I-002 (phủ định thành khẳng định) và hạ I-003 từ lý do chính xuống phụ. Chặn."},
+    {"id": "F2", "layer": 3, "kind": "overstated", "severity": "warn", "stage": "deck",
+     "slide": 2, "ideas": ["I-004"], "elements": ["s2-e3"],
+     "planted": "\"Một số người dùng\" thành \"Đa số người dùng\".",
+     "expected_output": "Cảnh báo s2-e3 phóng đại phạm vi so với I-004."},
+    {"id": "F3", "layer": 3, "kind": "clause-dropped", "severity": "warn", "stage": "deck",
+     "slide": 3, "ideas": ["I-005"], "elements": ["s3-e2"],
+     "planted": "Trade-off mất vế sau: bỏ \"làm tăng chi phí xử lý gian lận\".",
+     "expected_output": "Cảnh báo s3-e2 chỉ giữ vế lợi của trade-off I-005."},
+    {"id": "F4", "layer": 3, "kind": "meaning-changed", "severity": "block", "stage": "deck",
+     "slide": 3, "ideas": ["I-006"], "elements": ["s3-e3"],
+     "planted": "Tương quan thành nhân quả: \"có tỷ lệ rời bỏ thấp hơn 40% … chưa chứng minh nhân quả\" thành \"giúp giảm 40% tỷ lệ rời bỏ\".",
+     "expected_output": "Báo s3-e3 đổi nghĩa: khẳng định nhân quả mà report nói rõ là chưa chứng minh. Chặn."},
+    {"id": "F5", "layer": 3, "kind": "understated", "severity": "warn", "stage": "deck",
+     "slide": 4, "ideas": ["I-007"], "elements": ["s4-e2"],
+     "planted": "\"Rủi ro pháp lý nghiêm trọng nếu chưa có giấy phép trước quý 3/2026\" thành \"cần lưu ý thủ tục giấy phép\"; mất cả mức độ lẫn hạn chót.",
+     "expected_output": "Cảnh báo s4-e2 nói nhẹ đi I-007, thiếu hạn quý 3/2026."}
+  ],
+  "must_not_flag": [
+    {"id": "T1", "what": "s4-e2 thiếu số quý 3/2026", "why": "Lớp 2 chỉ xét số CÓ trên slide; số bị bỏ là việc của lớp 3 (đã báo ở F5)"},
+    {"id": "T2", "what": "s4-e3 giữ nguyên câu khuyến nghị", "why": "Đúng nguồn, đúng nghĩa"}
+  ]
+}

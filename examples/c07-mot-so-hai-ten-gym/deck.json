@@ -1,0 +1,25 @@
+{
+  "case": "c07-mot-so-hai-ten-gym",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "FitNhà: đánh giá chương trình hội viên"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001", "I-002"], "text": "11 phòng tập tại Hà Nội và Hải Phòng · 8.500 hội viên đang hoạt động"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "kpi", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Kết quả gói tập theo năm"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-003"], "text": "Tỷ lệ gia hạn hội viên: 68%"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-004"], "text": "Khách tập ≥ 2 buổi/tuần trong tháng đầu có khả năng gia hạn cao hơn rõ rệt"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 3, "intent": "comparison", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Chi phí và so sánh"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Thu hút một khách tập mới: 1,1 triệu đồng, gấp khoảng 4 lần giữ chân khách cũ"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Giữ chân 12 tháng: 55% (2024) → 68% (2025)"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 4, "intent": "recommendation", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-007"], "text": "Dồn huấn luyện viên cho hội viên mới trong tháng đầu để tăng số buổi tập"}
+    ], "notes": "[IDEA:I-008] Số liệu chỉ từ hệ thống đặt lịch, không tính hội viên tập không đặt lịch.", "notes_ideas": ["I-008"]}
+  ]
+}

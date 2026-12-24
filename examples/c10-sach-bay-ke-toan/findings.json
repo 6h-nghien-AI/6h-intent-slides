@@ -1,0 +1,11 @@
+{
+  "case": "c10-sach-bay-ke-toan",
+  "expected_findings": [],
+  "must_not_flag": [
+    {"id": "T1", "kind": "missing-a-idea", "ideas": ["I-004"], "what": "Quy mô đội ngũ (I-004, I-005) không có trên deck", "why": "Hai ý mức C, được phép bỏ"},
+    {"id": "T2", "kind": "number-not-in-source", "elements": ["s2-e3"], "tokens": ["62,5"], "what": "Biên lợi nhuận gộp 62,5% không có trong report", "why": "Số tự tính I-012 có công thức và đã được duyệt (quy tắc 3)"},
+    {"id": "T3", "kind": "unsourced-content", "elements": ["s2-e0", "s2-e9"], "what": "Thanh điều hướng và số trang có chữ số nhưng không có sources", "why": "role nav / page-number được miễn"},
+    {"id": "T4", "kind": "report-same-value-two-names", "ideas": ["I-008", "I-009"], "what": "Hai con số 20% mang hai tên chỉ số khác nhau", "why": "Hai chỉ số khác nhau thật (tỷ lệ chuyển đổi dùng thử và tỷ lệ khách mới từ giới thiệu), tình cờ cùng giá trị. Gom theo giá trị chỉ ra nghi vấn; AI phải xem lại rồi bỏ"},
+    {"id": "T5", "kind": "term-drift", "elements": ["s3-e3"], "what": "Bảng ghi \"Dùng thử → trả phí\" thay cho \"Tỷ lệ dùng thử chuyển sang trả phí\"", "why": "Rút gọn nhãn trong bảng, không đổi thuật ngữ"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case": "c02-roi-y-giao-hang",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Giao Xanh: giao hàng bằng xe đạp điện tại Hà Nội"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "key-facts", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Tổng quan"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Giao hàng chặng cuối bằng xe đạp điện tại 4 quận nội thành Hà Nội, từ 3/2024"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-003"], "text": "Trung bình 2.300 đơn mỗi ngày"}
+    ], "notes": "[IDEA:I-002] Đội ngũ hiện có 120 tài xế.", "notes_ideas": ["I-002"]},
+    {"number": 3, "intent": "kpi", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Hiệu quả vận hành"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-004"], "text": "14.500 đồng/đơn, thấp hơn 20% so với xe máy xăng cùng phạm vi"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-005"], "text": "93% đơn giao đúng hẹn (quý gần nhất)"}
+    ], "notes": "[IDEA:I-007] Khách chính là cửa hàng bán lẻ trực tuyến nhỏ, chiếm 70% số đơn.", "notes_ideas": ["I-007"]},
+    {"number": 4, "intent": "recommendation", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-009"], "text": "Ký hợp đồng thuê pin dài hạn với một nhà cung cấp để giảm chi phí thay pin"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-010"], "text": "Mở thêm 2 quận lân cận khi vượt 3.000 đơn/ngày"}
+    ], "notes": "[IDEA:I-011] Số liệu chi phí lấy từ sổ sách nội bộ, chưa kiểm toán.", "notes_ideas": ["I-011"]}
+  ]
+}

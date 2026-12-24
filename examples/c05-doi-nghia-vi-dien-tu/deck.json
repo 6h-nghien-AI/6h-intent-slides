@@ -1,0 +1,26 @@
+{
+  "case": "c05-doi-nghia-vi-dien-tu",
+  "stage": "deck",
+  "simulated": true,
+  "slides": [
+    {"number": 1, "intent": "title", "elements": [
+      {"id": "s1-e1", "role": "deck-title", "kind": "text", "sources": [], "text": "Ví Sen: vì sao người dùng ở lại và rời đi"},
+      {"id": "s1-e2", "role": "content", "kind": "text", "sources": ["I-001"], "text": "Ví điện tử trong ứng dụng gọi xe Đi Đâu · 1,2 triệu người dùng hoạt động hằng tháng"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 2, "intent": "key-finding", "elements": [
+      {"id": "s2-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Vì sao chọn Ví Sen"},
+      {"id": "s2-e2", "role": "content", "kind": "text", "sources": ["I-002", "I-003"], "text": "Lý do chính: phí giao dịch thấp, cộng thêm việc ví có sẵn khi gọi xe"},
+      {"id": "s2-e3", "role": "content", "kind": "text", "sources": ["I-004"], "text": "Đa số người dùng dùng Ví Sen để chia tiền với bạn bè"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 3, "intent": "drivers", "elements": [
+      {"id": "s3-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Yếu tố giữ chân"},
+      {"id": "s3-e2", "role": "content", "kind": "text", "sources": ["I-005"], "text": "Liên kết ngân hàng: +25% giao dịch mỗi người dùng"},
+      {"id": "s3-e3", "role": "content", "kind": "text", "sources": ["I-006"], "text": "Bật tính năng tiết kiệm giúp giảm 40% tỷ lệ rời bỏ"}
+    ], "notes": "", "notes_ideas": []},
+    {"number": 4, "intent": "risk-action", "elements": [
+      {"id": "s4-e1", "role": "section-title", "kind": "text", "sources": [], "text": "Rủi ro và khuyến nghị"},
+      {"id": "s4-e2", "role": "content", "kind": "text", "sources": ["I-007"], "text": "Cần lưu ý thủ tục giấy phép trung gian thanh toán"},
+      {"id": "s4-e3", "role": "content", "kind": "text", "sources": ["I-008"], "text": "Ưu tiên nộp hồ sơ giấy phép trước khi mở rộng tính năng mới"}
+    ], "notes": "[IDEA:I-009] Thử nghiệm A/B tính năng tiết kiệm để kiểm tra quan hệ nhân quả với tỷ lệ rời bỏ.", "notes_ideas": ["I-009"]}
+  ]
+}
