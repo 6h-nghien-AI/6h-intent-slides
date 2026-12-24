@@ -120,7 +120,7 @@ class Case:
             if tags != s.get("notes_ideas", []):
                 self.err(f"slide {s['number']}: notes_ideas {s.get('notes_ideas')} khác mã trong notes {tags}")
             for e in walk(s["elements"]):
-                if e.get("role", "content") not in EXEMPT_ROLES | {"content"}:
+                if e.get("role", "content") not in EXEMPT_ROLES | {"content", "citation"}:
                     self.err(f"{e['id']}: role lạ {e.get('role')}")
 
     def check_findings_format(self):
@@ -162,7 +162,9 @@ class Case:
                 continue
             if not e.get("text", "").strip():
                 continue
-            content.append(e)
+            cite = e.get("role") == "citation"  # không tính phủ ý, không xét trùng (0005)
+            if not cite:
+                content.append(e)
             src = e.get("sources", [])
             if not src:
                 out.append({"kind": "unsourced-content", "ideas": [], "elements": [eid]})
@@ -170,7 +172,7 @@ class Case:
             for i in src:
                 if i not in self.ideas:
                     out.append({"kind": "unknown-source-id", "ideas": [i], "elements": [eid]})
-                else:
+                elif not cite:
                     on_slide.add(i)
             valid = [self.ideas[i] for i in src if i in self.ideas]
             if valid:  # mã sai đã báo ở unknown-source-id, không so số

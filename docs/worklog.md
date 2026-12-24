@@ -5,6 +5,12 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-23
+- Đề xuất quyết định 0005: citation hai chế độ (`source_line` mặc định, `point`), định dạng `(Author year)`
+- Cập nhật `content-fidelity.md`, `workflow.md`, schema (slot `citation`), `evals/check_cases.py` (role `citation`)
+
+**Việc tiếp theo:** A và B duyệt thay đổi schema; engine đặt dòng citation; sau khi merge thì tạo spec v1.2.
+
 ## 2026-12-20 — Ca kiểm thử đối chiếu ngược (việc 8)
 - Chốt format bảng ý: `docs/design/content-fidelity.md` v0.2 mục 2 + `evals/schemas/idea-ledger.schema.json`
   (thêm `metric` cho dữ kiện số, `derived` cho số tự tính, `role` cho phần tử được miễn `sources`)
