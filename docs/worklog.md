@@ -5,6 +5,18 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-20 — Chọn stack engine
+**Quyết định:** engine viết bằng python-pptx → `docs/decisions/0004-engine-python-pptx.md`.
+Nhóm chọn sau khi xem trang so sánh hai thư viện (python-pptx và pptxgenjs, chạy thử cùng một slide).
+
+**Đã làm:** khung package `engine/intent_engine/`: helper dựng phần tử (bullet thật, bảng không style theme,
+shape không bóng, canh chữ rõ, `sources` trong alt text), đọc template ra token JSON, đọc ngược deck,
+render PNG qua LibreOffice. Có test (`engine/tests/`).
+
+**Kiểm trên Canva:** bullet thật giữ được thụt lề và cỡ chữ cấp 2 (Canva đổi ký tự cấp 2 thành `◦`); alt text `sources` còn đủ trên textbox, shape, bảng (giới hạn 250 ký tự). Chi tiết trong `engine/README.md`.
+
+**Việc tiếp theo:** kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
+
 ## 2026-12-20 — Ca kiểm thử đối chiếu ngược (việc 8)
 - Chốt format bảng ý: `docs/design/content-fidelity.md` v0.2 mục 2 + `evals/schemas/idea-ledger.schema.json`
   (thêm `metric` cho dữ kiện số, `derived` cho số tự tính, `role` cho phần tử được miễn `sources`)
