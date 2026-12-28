@@ -11,6 +11,18 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 **Việc tiếp theo:** A và B duyệt thay đổi schema; engine đặt dòng citation; sau khi merge thì tạo spec v1.2.
 
+## 2026-12-20 — Chọn stack engine
+**Quyết định:** engine viết bằng python-pptx → `docs/decisions/0004-engine-python-pptx.md`.
+Nhóm chọn sau khi xem trang so sánh hai thư viện (python-pptx và pptxgenjs, chạy thử cùng một slide).
+
+**Đã làm:** khung package `engine/intent_engine/`: helper dựng phần tử (bullet thật, bảng không style theme,
+shape không bóng, canh chữ rõ, `sources` trong alt text), đọc template ra token JSON, đọc ngược deck,
+render PNG qua LibreOffice. Có test (`engine/tests/`).
+
+**Kiểm trên Canva:** bullet thật giữ được thụt lề và cỡ chữ cấp 2 (Canva đổi ký tự cấp 2 thành `◦`); alt text `sources` còn đủ trên textbox, shape, bảng (giới hạn 250 ký tự). Chi tiết trong `engine/README.md`.
+
+**Việc tiếp theo:** kiểm tràn chữ tự động; renderer đầu tiên khi schema v1 chốt.
+
 ## 2026-12-20 — M0: thử import PPTX vào Canva (việc 4)
 - M0 xong: `engine/m0/build_m0.py` dựng 4 file PPTX test (3 slide lõi × 2 font, mật độ 50/100/200 element, deck 36 slide)
 - Import tay vào Canva (connector Canva không nhận PPTX qua upload), soát bằng Claude in Chrome
