@@ -5,6 +5,12 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-28 — Chỗ chừa ảnh và nguồn tạo ảnh
+
+- Đề xuất quyết định 0006: slot ảnh, cấu trúc prompt, thứ tự ưu tiên công cụ tạo ảnh
+
+**Việc tiếp theo:** thử Codex CLI / `agy` sau khi xong nội dung, bố cục và vòng tự kiểm.
+
 ## 2026-12-23
 - Đề xuất quyết định 0005: citation ba chế độ (`point` mặc định, `source_line`, `hybrid` hạn chế), định dạng `(Author year)`
 - Cập nhật `content-fidelity.md`, `workflow.md`, schema (slot `citation`), `evals/check_cases.py` (role `citation`)
