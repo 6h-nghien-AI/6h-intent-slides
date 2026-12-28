@@ -27,7 +27,7 @@ Render cần LibreOffice (`soffice`) và poppler (`pdftoppm`) trong PATH.
 | `intent_engine/render.py` | LibreOffice → PDF → PNG |
 | `tests/` | Deck mẫu 1 slide (số liệu tự đặt) và test cho từng phần |
 | `checks/build_canva_check.py` | Dựng deck 3 slide để import vào Canva kiểm bullet, alt text, slide mẫu |
-| `m0/` | Script và kết quả thử import Canva (PR #6) |
+| `m0/` | Script và kết quả M0 (thử import Canva). Giới hạn thụt lề bullet cấp 2 ở M0 đã hết khi dùng bullet thật, xem bên dưới |
 
 ## Quy ước rút ra từ M0
 
