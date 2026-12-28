@@ -24,7 +24,7 @@
         "required": ["name", "kind"],
         "properties": {
           "name": { "type": "string" },
-          "kind": { "enum": ["title", "text", "number", "image", "chart", "icon", "list", "quote"] },
+          "kind": { "enum": ["title", "text", "number", "image", "chart", "icon", "list", "quote", "citation"] },
           "max_chars": { "type": "integer" },
           "min_items": { "type": "integer" },
           "max_items": { "type": "integer" },

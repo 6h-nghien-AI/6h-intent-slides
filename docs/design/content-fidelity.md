@@ -10,7 +10,7 @@ Report là nguồn duy nhất: AI được rút chữ và đổi hình thức, *
 
 1. Trước khi viết slide, đánh số mọi ý của report: luận điểm, số liệu, framework, so sánh, khuyến nghị, trade-off, hạn chế.
 2. Gắn mức cho từng ý: **A** bắt buộc lên slide · **B** vào speaker notes · **C** vào appendix hoặc bỏ. Người dùng duyệt danh sách (cổng 1).
-3. Số, đơn vị, tên riêng, citation chép nguyên. Số tự tính phải ghi công thức và được duyệt.
+3. Số, đơn vị, tên riêng chép nguyên. Citation giữ đúng tác giả và năm, trình bày dạng `(Author year)` (quyết định 0005). Số tự tính phải ghi công thức và được duyệt.
 4. Không thêm ý, ví dụ hay benchmark không có trong report.
 5. Gặp mâu thuẫn trong report thì **báo**, không tự sửa.
 6. Không đủ chỗ thì tách slide hoặc đổi cách thể hiện, không âm thầm cắt ý A.
@@ -71,6 +71,8 @@ Mọi phần tử chữ trên slide (tiêu đề, ô, bảng, chú thích) mang 
 — trong storyboard và trong file mô tả slide (engine ghi vào alt text: `sources: I-012, I-013`).
 Phần tử nội dung không có nguồn bị coi là **ý tự thêm**. Ngoại lệ, đánh dấu bằng `role`:
 `deck-title`, `section-title`, `nav`, `page-number` (đề xuất: engine đặt tên shape theo tiền tố `role:` để readback đọc ra).
+Dòng citation mang `role: citation`: vẫn phải có `sources` và được so dữ kiện (lớp 2), nhưng **không tính là đã phủ ý**
+và không bị xét trùng chữ (lớp 4).
 Ý B nằm trong speaker notes dạng `[IDEA:I-007] …`. Ý A chỉ có trong notes **không** tính là đã phủ.
 
 ## 3. Đối chiếu ngược: 5 lớp
@@ -81,7 +83,7 @@ lớp 3–5 cần AI đánh giá.
 | Lớp | Kiểm tra gì | Bắt được lỗi kiểu | Cách làm |
 |---|---|---|---|
 | **1. Phủ** | Mỗi ý A gắn với ≥1 phần tử trên slide; ý B có trong notes | Ý A bị rơi mất | Đếm từ `sources` |
-| **2. Dữ kiện** | Số, đơn vị, tên riêng, citation trên slide khớp đúng `facts` của ý được gắn | Sai số, đổi đơn vị, số "lạ" không có nguồn | So khớp chuỗi / số sau chuẩn hoá |
+| **2. Dữ kiện** | Số, đơn vị, tên riêng, citation trên slide khớp đúng `facts` của ý được gắn; ý có nguồn thì phải có citation đúng chỗ theo chế độ đã chọn (0005) | Sai số, đổi đơn vị, số "lạ" không có nguồn | So khớp chuỗi / số sau chuẩn hoá |
 | **3. Nghĩa** | Với mỗi ý A: chữ trên slide có giữ đủ nghĩa không | Thiếu một vế, đổi nghĩa, phóng đại, nói nhẹ đi | Một lượt AI **độc lập**: chỉ thấy câu gốc + chữ trên slide, không thấy lý luận lúc dựng storyboard (tránh tự xác nhận) |
 | **4. Chéo slide** | Hai ô gần như trùng chữ; cùng một số liệu mang hai tên khác nhau | Ô sau chép nguyên ô trước, làm rơi ý thật của ô sau; thuật ngữ lệch giữa các phần | So độ giống giữa các phần tử; gom `facts` theo giá trị và so tên gọi |
 | **5. Đọc ngược** | Chỉ đọc deck, tóm tắt lại các ý chính, so với danh sách ý A | Ý có mặt nhưng diễn đạt tới mức không nhận ra | Một lượt AI không được xem report |

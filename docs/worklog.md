@@ -5,6 +5,12 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-23
+- Đề xuất quyết định 0005: citation ba chế độ (`point` mặc định, `source_line`, `hybrid` hạn chế), định dạng `(Author year)`
+- Cập nhật `content-fidelity.md`, `workflow.md`, schema (slot `citation`), `evals/check_cases.py` (role `citation`)
+
+**Việc tiếp theo:** A và B duyệt thay đổi schema; engine đặt dòng citation; sau khi merge thì tạo spec v1.2.
+
 ## 2026-12-20 — Chọn stack engine
 **Quyết định:** engine viết bằng python-pptx → `docs/decisions/0004-engine-python-pptx.md`.
 Nhóm chọn sau khi xem trang so sánh hai thư viện (python-pptx và pptxgenjs, chạy thử cùng một slide).
