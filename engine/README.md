@@ -13,4 +13,5 @@ Dự kiến:
 **Làm đầu tiên — M0** (`docs/roadmap.md`): thử 3 slide (chữ dày, bảng, chart bằng shape) import vào Canva,
 thử tạo chart bằng Claude in Chrome, đo giới hạn element. Kết quả M0 quyết định cách viết phần còn lại.
 
-Chưa có code.
+**M0 xong (2026-12-20):** script và kết quả ở `engine/m0/`. Bảng, tiếng Việt, chart bằng shape, notes đều giữ được
+khi import, nên v1 giao Canva là chính. Giới hạn cần xử lý: thụt lề bullet cấp 2, tên font Google, canh chữ trong shape.
