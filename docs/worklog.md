@@ -5,6 +5,12 @@ Mục đích: ai (kể cả AI ở phiên sau) mở repo ra cũng nối tiếp �
 
 ---
 
+## 2026-12-23
+- Đề xuất quyết định 0005: citation ba chế độ (`point` mặc định, `source_line`, `hybrid` hạn chế), định dạng `(Author year)`
+- Cập nhật `content-fidelity.md`, `workflow.md`, schema (slot `citation`), `evals/check_cases.py` (role `citation`)
+
+**Việc tiếp theo:** A và B duyệt thay đổi schema; engine đặt dòng citation; sau khi merge thì tạo spec v1.2.
+
 ## 2026-12-20 — M0: thử import PPTX vào Canva (việc 4)
 - M0 xong: `engine/m0/build_m0.py` dựng 4 file PPTX test (3 slide lõi × 2 font, mật độ 50/100/200 element, deck 36 slide)
 - Import tay vào Canva (connector Canva không nhận PPTX qua upload), soát bằng Claude in Chrome
